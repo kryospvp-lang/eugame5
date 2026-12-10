@@ -1,0 +1,8 @@
+{
+  "name": "European Conquest 1939",
+  "description": "Avrupa, Türkiye, Kafkasya, Orta Doğu, Arap Yarımadası ve Kuzey Afrika'yı kapsayan gerçek zamanlı, tek oyunculu ve çok oyunculu 1939 büyük strateji oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

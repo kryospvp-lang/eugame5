@@ -1,0 +1,1690 @@
+{
+  "schemaVersion": 1,
+  "scenarioIds": ["1939_hist", "1939_alt"],
+  "minorDefaults": {
+    "default": {
+      "money": 15000,
+      "manpowerPerMillion": 7500,
+      "maxManpowerPerMillion": 24000,
+      "diplomacyPoints": 28,
+      "researchSlots": 1,
+      "mobilizationRate": 0.11,
+      "civilianRatio": 0.65,
+      "researchedTechs": ["inf_1"],
+      "doctrine": {
+        "attackMult": 0.9,
+        "defenseMult": 0.96,
+        "tankMult": 0.85,
+        "airMult": 0.85,
+        "combinedArmsBonus": 0.0,
+        "commandEfficiency": 0.88,
+        "supplyMult": 0.9,
+        "commandPenalty": 0.04
+      },
+      "readiness": 68,
+      "experience": 10,
+      "morale": 82,
+      "supply": 84
+    },
+    "byRegion": {
+      "Avrupa": {
+        "researchedTechs": ["inf_1", "art_1"],
+        "doctrine": { "attackMult": 0.94, "defenseMult": 0.98, "commandEfficiency": 0.92, "commandPenalty": 0.02 }
+      },
+      "Türkiye ve Kafkasya": {
+        "researchedTechs": ["inf_1"],
+        "doctrine": { "attackMult": 0.92, "defenseMult": 1.0, "commandEfficiency": 0.9 }
+      },
+      "Orta Doğu": {
+        "researchedTechs": ["inf_1"],
+        "doctrine": { "attackMult": 0.86, "defenseMult": 0.95, "commandEfficiency": 0.84, "supplyMult": 0.85, "commandPenalty": 0.06 }
+      },
+      "Arap Yarımadası": {
+        "researchedTechs": [],
+        "doctrine": { "attackMult": 0.84, "defenseMult": 0.94, "commandEfficiency": 0.82, "supplyMult": 0.82, "commandPenalty": 0.08 }
+      },
+      "Kuzey Afrika": {
+        "researchedTechs": [],
+        "doctrine": { "attackMult": 0.84, "defenseMult": 0.94, "commandEfficiency": 0.82, "supplyMult": 0.84, "commandPenalty": 0.08 }
+      },
+      "Afrika": {
+        "researchedTechs": [],
+        "doctrine": { "attackMult": 0.82, "defenseMult": 0.95, "commandEfficiency": 0.8, "supplyMult": 0.82, "commandPenalty": 0.1 }
+      },
+      "Güney Amerika": {
+        "researchedTechs": ["inf_1"],
+        "doctrine": { "attackMult": 0.88, "defenseMult": 0.94, "commandEfficiency": 0.86, "supplyMult": 0.88 }
+      },
+      "Asya ve Pasifik": {
+        "researchedTechs": ["inf_1"],
+        "doctrine": { "attackMult": 0.86, "defenseMult": 0.94, "commandEfficiency": 0.84, "supplyMult": 0.86, "commandPenalty": 0.06 }
+      }
+    }
+  },
+  "countries": {
+    "GER": {
+      "money": 82000,
+      "manpower": 175000,
+      "maxManpower": 480000,
+      "diplomacyPoints": 55,
+      "factoryTarget": 44,
+      "civilianRatio": 0.34,
+      "researchSlots": 3,
+      "mobilizationRate": 0.28,
+      "education": 84,
+      "livingStandard": 76,
+      "stability": 82,
+      "rulingSupport": 84,
+      "resources": { "iron": 680, "oil": 320, "food": 640 },
+      "researchedTechs": [
+        "inf_1",
+        "inf_motorized",
+        "inf_2",
+        "tank_1",
+        "tank_2",
+        "art_1",
+        "art_aa",
+        "air_fighter_1",
+        "air_cas_1",
+        "air_bomber_1",
+        "radar_1",
+        "navy_destroyer",
+        "navy_submarine",
+        "navy_cruiser",
+        "eco_1",
+        "infra_logistics"
+      ],
+      "doctrine": {
+        "attackMult": 1.2,
+        "defenseMult": 1.05,
+        "tankMult": 1.25,
+        "airMult": 1.2,
+        "combinedArmsBonus": 0.18,
+        "commandEfficiency": 1.15,
+        "supplyMult": 1.08,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_ger_guderian", "level": 3, "assignToArmyIndex": 0 },
+        { "id": "cmd_ger_manstein", "level": 3, "assignToArmyIndex": 2 },
+        { "id": "cmd_ger_bock", "level": 2, "assignToArmyIndex": 1 },
+        { "id": "cmd_ger_rundstedt", "level": 2, "assignToArmyIndex": 3 },
+        { "id": "cmd_ger_rommel", "level": 2 }
+      ],
+      "armies": [
+        {
+          "name": "Heeresgruppe Nord (Panzergruppe)",
+          "provinceId": "ger_berlin",
+          "units": { "infantry": 26, "tank": 13, "antitank": 4, "artillery": 10, "motorized": 9, "antiair": 2 },
+          "experience": 46,
+          "morale": 97,
+          "supply": 98,
+          "readiness": 96,
+          "tacticalPlan": "breakthrough"
+        },
+        {
+          "name": "3. Armee (Doğu Prusya)",
+          "provinceId": "ger_konigsberg",
+          "units": { "infantry": 15, "tank": 5, "antitank": 2, "artillery": 5, "motorized": 4, "antiair": 1 },
+          "experience": 43,
+          "morale": 96,
+          "supply": 92,
+          "readiness": 95,
+          "tacticalPlan": "breakthrough"
+        },
+        {
+          "name": "Heeresgruppe Süd (10./14. Armee)",
+          "provinceId": "ger_dresden",
+          "units": { "infantry": 22, "tank": 8, "antitank": 3, "artillery": 8, "motorized": 5, "antiair": 1 },
+          "experience": 45,
+          "morale": 96,
+          "supply": 96,
+          "readiness": 96,
+          "tacticalPlan": "breakthrough"
+        },
+        {
+          "name": "Heeresgruppe C (Siegfried Hattı)",
+          "provinceId": "ger_cologne",
+          "units": { "infantry": 20, "tank": 1, "antitank": 4, "artillery": 6, "motorized": 1, "antiair": 2 },
+          "experience": 36,
+          "morale": 92,
+          "supply": 96,
+          "readiness": 90,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "ger_berlin", "count": 36, "mission": "air_superiority", "targetProvinceId": "pol_warsaw" },
+        { "type": "cas", "provinceId": "ger_dresden", "count": 28, "mission": "cas", "targetProvinceId": "pol_krakow" },
+        { "type": "bomber", "provinceId": "ger_konigsberg", "count": 18, "mission": "bombing", "targetProvinceId": "pol_warsaw" }
+      ],
+      "fleets": [
+        {
+          "name": "Kriegsmarine Ana Filosu",
+          "provinceId": "ger_hamburg",
+          "ships": [
+            { "type": "battleship", "name": "KMS Scharnhorst" },
+            { "type": "battleship", "name": "KMS Gneisenau" },
+            { "type": "cruiser", "name": "KMS Admiral Graf Spee" },
+            { "type": "cruiser", "name": "KMS Deutschland" },
+            { "type": "cruiser", "name": "KMS Hipper" },
+            { "type": "destroyer", "name": "Z1 Leberecht Maass" },
+            { "type": "destroyer", "name": "Z2 Georg Thiele" },
+            { "type": "destroyer", "name": "Z3 Max Schultz" },
+            { "type": "destroyer", "name": "Z4 Richard Beitzen" },
+            { "type": "destroyer", "name": "Z5 Paul Jacobi" },
+            { "type": "destroyer", "name": "Z6 Theodor Riedel" },
+            { "type": "submarine", "name": "U-Boot Filotillası I" },
+            { "type": "submarine", "name": "U-Boot Filotillası II" },
+            { "type": "submarine", "name": "U-Boot Filotillası III" },
+            { "type": "submarine", "name": "U-Boot Filotillası IV" },
+            { "type": "transport", "name": "Baltık Nakliye I" }
+          ]
+        }
+      ],
+      "provinceBuildings": {
+        "ger_cologne": { "military_base": 2, "radar": 1 },
+        "ger_frankfurt": { "military_base": 1 },
+        "ger_berlin": { "airbase": 2, "radar": 1 },
+        "ger_dresden": { "airbase": 2 },
+        "ger_konigsberg": { "airbase": 1 }
+      }
+    },
+    "POL": {
+      "money": 26000,
+      "manpower": 72000,
+      "maxManpower": 185000,
+      "diplomacyPoints": 35,
+      "factoryTarget": 12,
+      "civilianRatio": 0.48,
+      "researchSlots": 1,
+      "mobilizationRate": 0.07,
+      "education": 60,
+      "livingStandard": 58,
+      "stability": 72,
+      "rulingSupport": 68,
+      "resources": { "iron": 220, "oil": 100, "food": 320 },
+      "researchedTechs": ["inf_1", "art_1", "air_fighter_1"],
+      "doctrine": {
+        "attackMult": 0.88,
+        "defenseMult": 0.94,
+        "tankMult": 0.8,
+        "airMult": 0.82,
+        "combinedArmsBonus": 0.02,
+        "commandEfficiency": 0.84,
+        "supplyMult": 0.84,
+        "commandPenalty": 0.08
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_pol_sikorski", "level": 2, "assignToArmyIndex": 0 },
+        { "id": "cmd_pol_anders", "level": 1, "assignToArmyIndex": 2 }
+      ],
+      "armies": [
+        {
+          "name": "Armia Warszawa (Merkez İhtiyat)",
+          "provinceId": "pol_warsaw",
+          "units": { "infantry": 21, "tank": 2, "antitank": 2, "artillery": 3, "motorized": 1, "antiair": 1 },
+          "experience": 18,
+          "morale": 86,
+          "supply": 78,
+          "readiness": 56,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Armia Pomorze (Koridor Hattı)",
+          "provinceId": "pol_danzig",
+          "units": { "infantry": 12, "tank": 0, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 },
+          "experience": 15,
+          "morale": 82,
+          "supply": 68,
+          "readiness": 50,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Armia Kraków & Łódź",
+          "provinceId": "pol_krakow",
+          "units": { "infantry": 17, "tank": 1, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 },
+          "experience": 16,
+          "morale": 84,
+          "supply": 74,
+          "readiness": 54,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Doğu Sınır Tugayları",
+          "provinceId": "pol_lwow",
+          "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 },
+          "experience": 12,
+          "morale": 78,
+          "supply": 70,
+          "readiness": 48,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "pol_warsaw", "count": 12, "mission": "air_superiority", "targetProvinceId": "pol_warsaw" },
+        { "type": "bomber", "provinceId": "pol_warsaw", "count": 4, "mission": "idle", "targetProvinceId": "pol_warsaw" }
+      ],
+      "fleets": [
+        {
+          "name": "Polonya Baltık Filotillası",
+          "provinceId": "pol_danzig",
+          "ships": [
+            { "type": "destroyer", "name": "ORP Błyskawica" },
+            { "type": "destroyer", "name": "ORP Grom" },
+            { "type": "submarine", "name": "ORP Orzeł" }
+          ]
+        }
+      ],
+      "provinceBuildings": {
+        "pol_warsaw": { "military_base": 1, "airbase": 1 }
+      }
+    },
+    "RUS": {
+      "money": 76000,
+      "manpower": 520000,
+      "maxManpower": 1200000,
+      "diplomacyPoints": 45,
+      "factoryTarget": 52,
+      "civilianRatio": 0.42,
+      "researchSlots": 2,
+      "mobilizationRate": 0.11,
+      "education": 66,
+      "livingStandard": 54,
+      "stability": 74,
+      "rulingSupport": 78,
+      "resources": { "iron": 1100, "oil": 950, "food": 920 },
+      "researchedTechs": ["inf_1", "tank_1", "art_1", "air_fighter_1", "air_bomber_1", "eco_1"],
+      "doctrine": {
+        "attackMult": 0.78,
+        "defenseMult": 1.0,
+        "tankMult": 0.8,
+        "airMult": 0.84,
+        "combinedArmsBonus": 0.02,
+        "commandEfficiency": 0.66,
+        "supplyMult": 0.75,
+        "commandPenalty": 0.34
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_rus_zhukov", "level": 2, "assignToArmyIndex": 0 },
+        { "id": "cmd_rus_timoshenko", "level": 1, "assignToArmyIndex": 1 }
+      ],
+      "armies": [
+        {
+          "name": "Moskova Askerî Bölgesi",
+          "provinceId": "rus_moscow",
+          "units": { "infantry": 48, "tank": 14, "antitank": 4, "artillery": 10, "motorized": 3, "antiair": 1 },
+          "experience": 14,
+          "morale": 82,
+          "supply": 78,
+          "readiness": 56,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Leningrad Cephesi",
+          "provinceId": "rus_leningrad",
+          "units": { "infantry": 34, "tank": 8, "antitank": 3, "artillery": 7, "motorized": 2, "antiair": 1 },
+          "experience": 13,
+          "morale": 80,
+          "supply": 76,
+          "readiness": 54,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Batı Özel Askerî Bölgesi",
+          "provinceId": "rus_smolensk",
+          "units": { "infantry": 42, "tank": 12, "antitank": 3, "artillery": 8, "motorized": 2, "antiair": 1 },
+          "experience": 12,
+          "morale": 78,
+          "supply": 75,
+          "readiness": 52,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Güney & Kafkasya Ordusu",
+          "provinceId": "rus_rostov",
+          "units": { "infantry": 34, "tank": 7, "antitank": 2, "artillery": 6, "motorized": 2, "antiair": 0 },
+          "experience": 12,
+          "morale": 78,
+          "supply": 76,
+          "readiness": 52,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "rus_moscow", "count": 28, "mission": "air_superiority", "targetProvinceId": "rus_smolensk" },
+        { "type": "bomber", "provinceId": "rus_leningrad", "count": 16, "mission": "idle", "targetProvinceId": "rus_leningrad" }
+      ],
+      "fleets": [
+        {
+          "name": "Baltık Kızıl Filosu",
+          "provinceId": "rus_leningrad",
+          "ships": [
+            { "type": "battleship", "name": "Marat" },
+            { "type": "battleship", "name": "Oktyabrskaya Revolyutsiya" },
+            { "type": "cruiser", "name": "Kirov" },
+            { "type": "destroyer", "name": "Gnevny" },
+            { "type": "destroyer", "name": "Gordy" },
+            { "type": "destroyer", "name": "Grozyashchy" },
+            { "type": "submarine", "name": "Baltık Denizaltı Grubu I" },
+            { "type": "submarine", "name": "Baltık Denizaltı Grubu II" },
+            { "type": "transport", "name": "Baltık Nakliye" }
+          ]
+        }
+      ]
+    },
+    "UK": {
+      "money": 88000,
+      "manpower": 110000,
+      "maxManpower": 320000,
+      "diplomacyPoints": 60,
+      "factoryTarget": 38,
+      "civilianRatio": 0.5,
+      "researchSlots": 3,
+      "mobilizationRate": 0.12,
+      "education": 84,
+      "livingStandard": 82,
+      "stability": 84,
+      "rulingSupport": 70,
+      "resources": { "iron": 520, "oil": 480, "food": 460 },
+      "researchedTechs": [
+        "inf_1",
+        "inf_motorized",
+        "tank_1",
+        "art_1",
+        "art_aa",
+        "air_fighter_1",
+        "air_bomber_1",
+        "radar_1",
+        "navy_destroyer",
+        "navy_submarine",
+        "navy_cruiser",
+        "navy_battleship",
+        "navy_carrier",
+        "eco_1"
+      ],
+      "doctrine": {
+        "attackMult": 0.96,
+        "defenseMult": 1.06,
+        "tankMult": 0.96,
+        "airMult": 1.16,
+        "combinedArmsBonus": 0.08,
+        "commandEfficiency": 1.05,
+        "supplyMult": 1.1,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_uk_brooke", "level": 2, "assignToArmyIndex": 0 },
+        { "id": "cmd_uk_montgomery", "level": 2, "assignToArmyIndex": 1 }
+      ],
+      "armies": [
+        {
+          "name": "British Expeditionary Force (BEF)",
+          "provinceId": "uk_london",
+          "units": { "infantry": 16, "tank": 3, "antitank": 2, "artillery": 4, "motorized": 3, "antiair": 2 },
+          "experience": 28,
+          "morale": 92,
+          "supply": 96,
+          "readiness": 78,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Home Forces (Kuzey Komutanlığı)",
+          "provinceId": "uk_manchester",
+          "units": { "infantry": 10, "tank": 1, "antitank": 1, "artillery": 2, "motorized": 1, "antiair": 1 },
+          "experience": 22,
+          "morale": 90,
+          "supply": 95,
+          "readiness": 72,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "uk_london", "count": 32, "mission": "air_superiority", "targetProvinceId": "uk_london" },
+        { "type": "bomber", "provinceId": "uk_manchester", "count": 22, "mission": "idle", "targetProvinceId": "uk_manchester" }
+      ],
+      "fleets": [
+        {
+          "name": "Royal Navy Home Fleet",
+          "provinceId": "uk_edinburgh",
+          "ships": [
+            { "type": "carrier", "name": "HMS Ark Royal" },
+            { "type": "carrier", "name": "HMS Courageous" },
+            { "type": "battleship", "name": "HMS Hood" },
+            { "type": "battleship", "name": "HMS Nelson" },
+            { "type": "battleship", "name": "HMS Rodney" },
+            { "type": "battleship", "name": "HMS Royal Oak" },
+            { "type": "cruiser", "name": "HMS Exeter" },
+            { "type": "cruiser", "name": "HMS Ajax" },
+            { "type": "cruiser", "name": "HMS Southampton" },
+            { "type": "destroyer", "name": "HMS Cossack" },
+            { "type": "destroyer", "name": "HMS Kelly" },
+            { "type": "destroyer", "name": "HMS Glowworm" },
+            { "type": "destroyer", "name": "HMS Afridi" },
+            { "type": "destroyer", "name": "HMS Eskimo" },
+            { "type": "submarine", "name": "HMS Triton" },
+            { "type": "transport", "name": "Kraliyet Konvoyu I" },
+            { "type": "transport", "name": "Kraliyet Konvoyu II" }
+          ]
+        },
+        {
+          "name": "Mediterranean Fleet",
+          "provinceId": "uk_london",
+          "ships": [
+            { "type": "carrier", "name": "HMS Glorious" },
+            { "type": "battleship", "name": "HMS Warspite" },
+            { "type": "battleship", "name": "HMS Malaya" },
+            { "type": "cruiser", "name": "HMS Orion" },
+            { "type": "cruiser", "name": "HMS Penelope" },
+            { "type": "destroyer", "name": "HMS Jervis" },
+            { "type": "destroyer", "name": "HMS Nubian" },
+            { "type": "transport", "name": "Akdeniz Nakliye" }
+          ]
+        }
+      ],
+      "provinceBuildings": {
+        "uk_london": { "radar": 2, "airbase": 2, "port": 2 },
+        "uk_edinburgh": { "port": 2 }
+      }
+    },
+    "FRA": {
+      "money": 64000,
+      "manpower": 145000,
+      "maxManpower": 360000,
+      "diplomacyPoints": 48,
+      "factoryTarget": 30,
+      "civilianRatio": 0.52,
+      "researchSlots": 2,
+      "mobilizationRate": 0.09,
+      "education": 78,
+      "livingStandard": 75,
+      "stability": 68,
+      "rulingSupport": 58,
+      "resources": { "iron": 540, "oil": 210, "food": 580 },
+      "researchedTechs": ["inf_1", "tank_1", "art_1", "art_aa", "air_fighter_1", "air_bomber_1", "infra_forts", "navy_destroyer", "navy_battleship"],
+      "doctrine": {
+        "attackMult": 0.86,
+        "defenseMult": 1.04,
+        "tankMult": 0.85,
+        "airMult": 0.9,
+        "combinedArmsBonus": 0.03,
+        "commandEfficiency": 0.8,
+        "supplyMult": 0.94,
+        "commandPenalty": 0.14
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_fra_gamelin", "level": 1, "assignToArmyIndex": 0 },
+        { "id": "cmd_fra_weygand", "level": 1, "assignToArmyIndex": 1 },
+        { "id": "cmd_fra_degaulle", "level": 2 }
+      ],
+      "armies": [
+        {
+          "name": "Groupe d'Armées 1 (Kuzey-Paris)",
+          "provinceId": "fra_paris",
+          "units": { "infantry": 24, "tank": 6, "antitank": 3, "artillery": 6, "motorized": 2, "antiair": 1 },
+          "experience": 20,
+          "morale": 84,
+          "supply": 90,
+          "readiness": 68,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Groupe d'Armées 2 (Maginot Hattı)",
+          "provinceId": "fra_strasbourg",
+          "units": { "infantry": 28, "tank": 3, "antitank": 4, "artillery": 7, "motorized": 1, "antiair": 2 },
+          "experience": 24,
+          "morale": 88,
+          "supply": 92,
+          "readiness": 74,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "1ère Armée (Flandre Sınırı)",
+          "provinceId": "fra_calais",
+          "units": { "infantry": 16, "tank": 4, "antitank": 2, "artillery": 3, "motorized": 2, "antiair": 1 },
+          "experience": 20,
+          "morale": 84,
+          "supply": 88,
+          "readiness": 66,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Armée des Alpes (Lyon)",
+          "provinceId": "fra_lyon",
+          "units": { "infantry": 14, "tank": 1, "antitank": 1, "artillery": 3, "motorized": 0, "antiair": 0 },
+          "experience": 18,
+          "morale": 86,
+          "supply": 88,
+          "readiness": 66,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "fra_paris", "count": 20, "mission": "air_superiority", "targetProvinceId": "fra_strasbourg" },
+        { "type": "bomber", "provinceId": "fra_lyon", "count": 10, "mission": "idle", "targetProvinceId": "fra_lyon" }
+      ],
+      "fleets": [
+        {
+          "name": "Marine Nationale (Atlantik)",
+          "provinceId": "fra_brest",
+          "ships": [
+            { "type": "battleship", "name": "Dunkerque" },
+            { "type": "battleship", "name": "Strasbourg" },
+            { "type": "battleship", "name": "Bretagne" },
+            { "type": "cruiser", "name": "Algérie" },
+            { "type": "cruiser", "name": "Foch" },
+            { "type": "destroyer", "name": "Le Fantasque" },
+            { "type": "destroyer", "name": "Mogador" },
+            { "type": "destroyer", "name": "Volta" },
+            { "type": "submarine", "name": "Surcouf" },
+            { "type": "transport", "name": "Atlantik Nakliye" }
+          ]
+        },
+        {
+          "name": "Flotte de Méditerranée (Toulon)",
+          "provinceId": "fra_marseille",
+          "ships": [
+            { "type": "battleship", "name": "Provence" },
+            { "type": "cruiser", "name": "Suffren" },
+            { "type": "destroyer", "name": "Vauquelin" },
+            { "type": "destroyer", "name": "Kersaint" },
+            { "type": "transport", "name": "Akdeniz Nakliye" }
+          ]
+        }
+      ],
+      "provinceBuildings": {
+        "fra_strasbourg": { "military_base": 3 },
+        "fra_paris": { "airbase": 2 }
+      }
+    },
+    "ITA": {
+      "money": 36000,
+      "manpower": 115000,
+      "maxManpower": 290000,
+      "diplomacyPoints": 38,
+      "factoryTarget": 20,
+      "civilianRatio": 0.48,
+      "researchSlots": 2,
+      "mobilizationRate": 0.1,
+      "education": 62,
+      "livingStandard": 60,
+      "stability": 74,
+      "rulingSupport": 76,
+      "resources": { "iron": 210, "oil": 115, "food": 390 },
+      "researchedTechs": ["inf_1", "tank_1", "art_1", "air_fighter_1", "navy_destroyer", "navy_cruiser"],
+      "doctrine": {
+        "attackMult": 0.87,
+        "defenseMult": 0.92,
+        "tankMult": 0.8,
+        "airMult": 0.9,
+        "combinedArmsBonus": 0.02,
+        "commandEfficiency": 0.8,
+        "supplyMult": 0.82,
+        "commandPenalty": 0.12
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_ita_badoglio", "level": 1, "assignToArmyIndex": 0 },
+        { "id": "cmd_ita_messe", "level": 2, "assignToArmyIndex": 1 }
+      ],
+      "armies": [
+        {
+          "name": "Gruppo d'Armate Ovest (Milano)",
+          "provinceId": "ita_milan",
+          "units": { "infantry": 24, "tank": 2, "antitank": 1, "artillery": 4, "motorized": 1, "antiair": 1 },
+          "experience": 16,
+          "morale": 80,
+          "supply": 80,
+          "readiness": 68,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Armata del Po (Venedik)",
+          "provinceId": "ita_venice",
+          "units": { "infantry": 18, "tank": 2, "antitank": 1, "artillery": 3, "motorized": 1, "antiair": 0 },
+          "experience": 15,
+          "morale": 78,
+          "supply": 78,
+          "readiness": 66,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Roma Merkez Kolordusu",
+          "provinceId": "ita_rome",
+          "units": { "infantry": 16, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 1 },
+          "experience": 14,
+          "morale": 80,
+          "supply": 82,
+          "readiness": 65,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "ita_rome", "count": 16, "mission": "air_superiority", "targetProvinceId": "ita_rome" },
+        { "type": "bomber", "provinceId": "ita_milan", "count": 10, "mission": "idle", "targetProvinceId": "ita_milan" }
+      ],
+      "fleets": [
+        {
+          "name": "Regia Marina (Taranto)",
+          "provinceId": "ita_naples",
+          "ships": [
+            { "type": "battleship", "name": "RM Conte di Cavour" },
+            { "type": "battleship", "name": "RM Giulio Cesare" },
+            { "type": "cruiser", "name": "RM Zara" },
+            { "type": "cruiser", "name": "RM Fiume" },
+            { "type": "cruiser", "name": "RM Pola" },
+            { "type": "destroyer", "name": "RM Maestrale" },
+            { "type": "destroyer", "name": "RM Grecale" },
+            { "type": "destroyer", "name": "RM Libeccio" },
+            { "type": "submarine", "name": "Akdeniz Denizaltı Filosu" },
+            { "type": "transport", "name": "Regia Nakliye" }
+          ]
+        }
+      ]
+    },
+    "USA": {
+      "money": 140000,
+      "manpower": 180000,
+      "maxManpower": 950000,
+      "diplomacyPoints": 55,
+      "factoryTarget": 86,
+      "civilianRatio": 0.72,
+      "researchSlots": 4,
+      "mobilizationRate": 0.07,
+      "education": 88,
+      "livingStandard": 90,
+      "stability": 86,
+      "rulingSupport": 74,
+      "resources": { "iron": 1500, "oil": 1800, "food": 1400 },
+      "researchedTechs": [
+        "inf_1",
+        "inf_motorized",
+        "tank_1",
+        "art_1",
+        "art_aa",
+        "air_fighter_1",
+        "air_bomber_1",
+        "radar_1",
+        "navy_destroyer",
+        "navy_cruiser",
+        "navy_battleship",
+        "navy_carrier",
+        "eco_1",
+        "eco_slots",
+        "eco_2"
+      ],
+      "doctrine": {
+        "attackMult": 0.98,
+        "defenseMult": 1.02,
+        "tankMult": 0.98,
+        "airMult": 1.15,
+        "combinedArmsBonus": 0.1,
+        "commandEfficiency": 1.02,
+        "supplyMult": 1.18,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_usa_macarthur", "level": 2, "assignToArmyIndex": 0 },
+        { "id": "cmd_usa_eisenhower", "level": 2 }
+      ],
+      "armies": [
+        {
+          "name": "US First Army (Doğu Kıyısı)",
+          "provinceId": "usa_washington",
+          "units": { "infantry": 16, "tank": 2, "antitank": 1, "artillery": 3, "motorized": 2, "antiair": 1 },
+          "experience": 16,
+          "morale": 88,
+          "supply": 98,
+          "readiness": 52,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "US Pacific Garrison",
+          "provinceId": "usa_san_francisco",
+          "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 1, "antiair": 1 },
+          "experience": 15,
+          "morale": 86,
+          "supply": 96,
+          "readiness": 48,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "usa_new_york", "count": 16, "mission": "air_superiority", "targetProvinceId": "usa_new_york" },
+        { "type": "bomber", "provinceId": "usa_chicago", "count": 14, "mission": "idle", "targetProvinceId": "usa_chicago" }
+      ],
+      "fleets": [
+        {
+          "name": "US Atlantic Fleet",
+          "provinceId": "usa_new_york",
+          "ships": [
+            { "type": "carrier", "name": "USS Ranger" },
+            { "type": "battleship", "name": "USS New York" },
+            { "type": "battleship", "name": "USS Texas" },
+            { "type": "cruiser", "name": "USS Brooklyn" },
+            { "type": "cruiser", "name": "USS Wichita" },
+            { "type": "destroyer", "name": "USS Sims" },
+            { "type": "destroyer", "name": "USS Benson" },
+            { "type": "destroyer", "name": "USS Porter" },
+            { "type": "transport", "name": "Atlantik Konvoyu" }
+          ]
+        },
+        {
+          "name": "US Pacific Fleet",
+          "provinceId": "usa_san_francisco",
+          "ships": [
+            { "type": "carrier", "name": "USS Enterprise" },
+            { "type": "carrier", "name": "USS Lexington" },
+            { "type": "carrier", "name": "USS Saratoga" },
+            { "type": "battleship", "name": "USS Arizona" },
+            { "type": "battleship", "name": "USS California" },
+            { "type": "battleship", "name": "USS Pennsylvania" },
+            { "type": "cruiser", "name": "USS Indianapolis" },
+            { "type": "cruiser", "name": "USS Astoria" },
+            { "type": "destroyer", "name": "USS Farragut" },
+            { "type": "destroyer", "name": "USS Gridley" },
+            { "type": "submarine", "name": "USS Nautilus" },
+            { "type": "transport", "name": "Pasifik Nakliye" }
+          ]
+        }
+      ]
+    },
+    "JPN": {
+      "money": 58000,
+      "manpower": 160000,
+      "maxManpower": 420000,
+      "diplomacyPoints": 42,
+      "factoryTarget": 28,
+      "civilianRatio": 0.36,
+      "researchSlots": 2,
+      "mobilizationRate": 0.2,
+      "education": 78,
+      "livingStandard": 64,
+      "stability": 82,
+      "rulingSupport": 86,
+      "resources": { "iron": 240, "oil": 210, "food": 380 },
+      "researchedTechs": [
+        "inf_1",
+        "inf_2",
+        "tank_1",
+        "art_1",
+        "air_fighter_1",
+        "air_cas_1",
+        "air_bomber_1",
+        "navy_destroyer",
+        "navy_cruiser",
+        "navy_battleship",
+        "navy_carrier"
+      ],
+      "doctrine": {
+        "attackMult": 1.14,
+        "defenseMult": 1.06,
+        "tankMult": 0.94,
+        "airMult": 1.15,
+        "combinedArmsBonus": 0.1,
+        "commandEfficiency": 1.06,
+        "supplyMult": 0.92,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_jpn_yamashita", "level": 3, "assignToArmyIndex": 0 },
+        { "id": "cmd_jpn_terauchi", "level": 2, "assignToArmyIndex": 1 }
+      ],
+      "armies": [
+        {
+          "name": "Ana Sefer Ordusu (Tokyo-Çin)",
+          "provinceId": "jpn_tokyo",
+          "units": { "infantry": 34, "tank": 4, "antitank": 2, "artillery": 6, "motorized": 2, "antiair": 1 },
+          "experience": 38,
+          "morale": 96,
+          "supply": 90,
+          "readiness": 92,
+          "tacticalPlan": "breakthrough"
+        },
+        {
+          "name": "Kwantung Sefer Kolordusu",
+          "provinceId": "jpn_nagasaki",
+          "units": { "infantry": 22, "tank": 3, "antitank": 1, "artillery": 4, "motorized": 1, "antiair": 0 },
+          "experience": 34,
+          "morale": 94,
+          "supply": 86,
+          "readiness": 90,
+          "tacticalPlan": "attack"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "jpn_tokyo", "count": 26, "mission": "air_superiority", "targetProvinceId": "jpn_tokyo" },
+        { "type": "cas", "provinceId": "jpn_nagasaki", "count": 16, "mission": "idle", "targetProvinceId": "jpn_nagasaki" },
+        { "type": "bomber", "provinceId": "jpn_osaka", "count": 12, "mission": "idle", "targetProvinceId": "jpn_osaka" }
+      ],
+      "fleets": [
+        {
+          "name": "İmparatorluk Birleşik Filosu (Kure)",
+          "provinceId": "jpn_osaka",
+          "ships": [
+            { "type": "carrier", "name": "IJN Akagi" },
+            { "type": "carrier", "name": "IJN Kaga" },
+            { "type": "carrier", "name": "IJN Soryu" },
+            { "type": "battleship", "name": "IJN Nagato" },
+            { "type": "battleship", "name": "IJN Mutsu" },
+            { "type": "battleship", "name": "IJN Kongo" },
+            { "type": "cruiser", "name": "IJN Takao" },
+            { "type": "cruiser", "name": "IJN Mogami" },
+            { "type": "cruiser", "name": "IJN Tone" },
+            { "type": "destroyer", "name": "IJN Fubuki" },
+            { "type": "destroyer", "name": "IJN Kagero" },
+            { "type": "destroyer", "name": "IJN Yukikaze" },
+            { "type": "destroyer", "name": "IJN Shigure" },
+            { "type": "submarine", "name": "I-16 Denizaltı Grubu" },
+            { "type": "transport", "name": "Kıyı Çıkarma Filosu I" },
+            { "type": "transport", "name": "Kıyı Çıkarma Filosu II" }
+          ]
+        }
+      ]
+    },
+    "CHN": {
+      "money": 32000,
+      "manpower": 650000,
+      "maxManpower": 1600000,
+      "diplomacyPoints": 35,
+      "factoryTarget": 16,
+      "civilianRatio": 0.54,
+      "researchSlots": 1,
+      "mobilizationRate": 0.08,
+      "education": 44,
+      "livingStandard": 38,
+      "stability": 62,
+      "rulingSupport": 64,
+      "resources": { "iron": 280, "oil": 95, "food": 550 },
+      "researchedTechs": ["inf_1"],
+      "doctrine": {
+        "attackMult": 0.8,
+        "defenseMult": 0.98,
+        "tankMult": 0.72,
+        "airMult": 0.78,
+        "combinedArmsBonus": 0.0,
+        "commandEfficiency": 0.78,
+        "supplyMult": 0.78,
+        "commandPenalty": 0.16
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_chn_li", "level": 2, "assignToArmyIndex": 0 },
+        { "id": "cmd_chn_sun", "level": 2, "assignToArmyIndex": 1 }
+      ],
+      "armies": [
+        {
+          "name": "Merkez Cephe Ordusu (Nanking)",
+          "provinceId": "chn_nanking",
+          "units": { "infantry": 40, "tank": 1, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 },
+          "experience": 18,
+          "morale": 82,
+          "supply": 70,
+          "readiness": 68,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Chongqing Dağ Ordusu",
+          "provinceId": "chn_chongqing",
+          "units": { "infantry": 34, "tank": 0, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 },
+          "experience": 18,
+          "morale": 84,
+          "supply": 72,
+          "readiness": 70,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Kuzey Cephesi Kuvvetleri",
+          "provinceId": "chn_beijing",
+          "units": { "infantry": 24, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 },
+          "experience": 16,
+          "morale": 78,
+          "supply": 66,
+          "readiness": 65,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "chn_chongqing", "count": 6, "mission": "air_superiority", "targetProvinceId": "chn_chongqing" }
+      ]
+    },
+    "TUR": {
+      "money": 30000,
+      "manpower": 82000,
+      "maxManpower": 210000,
+      "diplomacyPoints": 42,
+      "factoryTarget": 13,
+      "civilianRatio": 0.56,
+      "researchSlots": 2,
+      "mobilizationRate": 0.13,
+      "education": 58,
+      "livingStandard": 56,
+      "stability": 82,
+      "rulingSupport": 78,
+      "resources": { "iron": 260, "oil": 110, "food": 360 },
+      "researchedTechs": ["inf_1", "art_1", "air_fighter_1"],
+      "doctrine": {
+        "attackMult": 0.96,
+        "defenseMult": 1.12,
+        "tankMult": 0.9,
+        "airMult": 0.92,
+        "combinedArmsBonus": 0.04,
+        "commandEfficiency": 1.0,
+        "supplyMult": 0.96,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_tur_fevzi", "level": 2, "assignToArmyIndex": 0 }
+      ],
+      "armies": [
+        {
+          "name": "1. Ordu (Trakya & Boğazlar)",
+          "provinceId": "tur_istanbul",
+          "units": { "infantry": 20, "tank": 1, "antitank": 2, "artillery": 3, "motorized": 0, "antiair": 1 },
+          "experience": 22,
+          "morale": 92,
+          "supply": 90,
+          "readiness": 78,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "2. Ordu (Anadolu & Doğu Cephesi)",
+          "provinceId": "tur_ankara",
+          "units": { "infantry": 12, "tank": 0, "antitank": 0, "artillery": 2, "motorized": 0, "antiair": 0 },
+          "experience": 19,
+          "morale": 90,
+          "supply": 88,
+          "readiness": 75,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "tur_ankara", "count": 8, "mission": "air_superiority", "targetProvinceId": "tur_istanbul" }
+      ],
+      "fleets": [
+        {
+          "name": "Türk Donanması (Gölcük)",
+          "provinceId": "tur_istanbul",
+          "ships": [
+            { "type": "cruiser", "name": "TCG Yavuz" },
+            { "type": "destroyer", "name": "TCG Kocatepe" },
+            { "type": "destroyer", "name": "TCG Adatepe" },
+            { "type": "submarine", "name": "TCG Dumlupınar" },
+            { "type": "transport", "name": "Marmara Nakliye" }
+          ]
+        }
+      ]
+    },
+    "FIN": {
+      "money": 20000,
+      "manpower": 38000,
+      "maxManpower": 95000,
+      "diplomacyPoints": 34,
+      "factoryTarget": 7,
+      "civilianRatio": 0.52,
+      "researchSlots": 1,
+      "mobilizationRate": 0.22,
+      "education": 78,
+      "livingStandard": 72,
+      "stability": 86,
+      "rulingSupport": 80,
+      "resources": { "iron": 150, "oil": 80, "food": 210 },
+      "researchedTechs": ["inf_1", "art_1", "infra_forts"],
+      "doctrine": {
+        "attackMult": 0.98,
+        "defenseMult": 1.48,
+        "tankMult": 0.85,
+        "airMult": 0.96,
+        "combinedArmsBonus": 0.08,
+        "commandEfficiency": 1.22,
+        "supplyMult": 1.14,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_fin_mannerheim", "level": 3, "assignToArmyIndex": 0 }
+      ],
+      "armies": [
+        {
+          "name": "Karelya Kıstağı Ordusu (Mannerheim Hattı)",
+          "provinceId": "fin_helsinki",
+          "units": { "infantry": 21, "tank": 0, "antitank": 5, "artillery": 4, "motorized": 0, "antiair": 1 },
+          "experience": 48,
+          "morale": 98,
+          "supply": 94,
+          "readiness": 94,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Kuzey Finlandiya Grubu",
+          "provinceId": "fin_oulu",
+          "units": { "infantry": 11, "tank": 0, "antitank": 2, "artillery": 2, "motorized": 0, "antiair": 0 },
+          "experience": 42,
+          "morale": 96,
+          "supply": 90,
+          "readiness": 90,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "airWings": [
+        { "type": "fighter", "provinceId": "fin_helsinki", "count": 6, "mission": "air_superiority", "targetProvinceId": "fin_helsinki" }
+      ],
+      "provinceBuildings": {
+        "fin_helsinki": { "military_base": 3 },
+        "fin_oulu": { "military_base": 2 }
+      }
+    },
+    "GRE": {
+      "money": 19000,
+      "manpower": 42000,
+      "maxManpower": 115000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 7,
+      "civilianRatio": 0.55,
+      "researchSlots": 1,
+      "mobilizationRate": 0.16,
+      "education": 60,
+      "livingStandard": 58,
+      "stability": 76,
+      "rulingSupport": 70,
+      "resources": { "iron": 140, "oil": 80, "food": 220 },
+      "researchedTechs": ["inf_1", "art_1", "infra_forts"],
+      "doctrine": {
+        "attackMult": 0.94,
+        "defenseMult": 1.18,
+        "tankMult": 0.85,
+        "airMult": 0.88,
+        "combinedArmsBonus": 0.04,
+        "commandEfficiency": 1.06,
+        "supplyMult": 0.98,
+        "commandPenalty": 0.0
+      },
+      "unlockedCommanders": [
+        { "id": "cmd_gre_papagos", "level": 3, "assignToArmyIndex": 0 }
+      ],
+      "armies": [
+        {
+          "name": "Epir & Makedonya Ordusu",
+          "provinceId": "gre_thessaloniki",
+          "units": { "infantry": 14, "tank": 0, "antitank": 2, "artillery": 3, "motorized": 0, "antiair": 0 },
+          "experience": 26,
+          "morale": 92,
+          "supply": 88,
+          "readiness": 82,
+          "tacticalPlan": "hold"
+        },
+        {
+          "name": "Atina Merkez Garnizonu",
+          "provinceId": "gre_athens",
+          "units": { "infantry": 8, "tank": 0, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 },
+          "experience": 20,
+          "morale": 90,
+          "supply": 90,
+          "readiness": 76,
+          "tacticalPlan": "hold"
+        }
+      ],
+      "fleets": [
+        {
+          "name": "Ege Kraliyet Donanması",
+          "provinceId": "gre_athens",
+          "ships": [
+            { "type": "cruiser", "name": "RHS Georgios Averof" },
+            { "type": "destroyer", "name": "RHS Vasilissa Olga" },
+            { "type": "transport", "name": "Ege Nakliye" }
+          ]
+        }
+      ],
+      "provinceBuildings": {
+        "gre_thessaloniki": { "military_base": 1 }
+      }
+    },
+    "ROM": {
+      "money": 26000,
+      "manpower": 78000,
+      "maxManpower": 200000,
+      "diplomacyPoints": 34,
+      "factoryTarget": 11,
+      "civilianRatio": 0.54,
+      "researchSlots": 1,
+      "mobilizationRate": 0.11,
+      "resources": { "iron": 210, "oil": 420, "food": 380 },
+      "researchedTechs": ["inf_1", "art_1", "air_fighter_1"],
+      "doctrine": { "attackMult": 0.9, "defenseMult": 0.98, "tankMult": 0.84, "airMult": 0.86, "commandEfficiency": 0.88, "supplyMult": 0.9, "commandPenalty": 0.04 },
+      "unlockedCommanders": [{ "id": "cmd_rom_antonescu", "level": 2, "assignToArmyIndex": 0 }],
+      "armies": [
+        { "name": "Romanya 1. Ordu", "provinceId": "rom_bucharest", "units": { "infantry": 14, "tank": 1, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 15, "morale": 84, "supply": 86, "readiness": 70 },
+        { "name": "Transilvanya & Moldova Kolordusu", "provinceId": "rom_cluj", "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 82, "supply": 82, "readiness": 66 }
+      ],
+      "airWings": [{ "type": "fighter", "provinceId": "rom_bucharest", "count": 7, "mission": "air_superiority", "targetProvinceId": "rom_bucharest" }]
+    },
+    "HUN": {
+      "money": 22000,
+      "manpower": 46000,
+      "maxManpower": 120000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 9,
+      "civilianRatio": 0.52,
+      "researchSlots": 1,
+      "mobilizationRate": 0.13,
+      "resources": { "iron": 180, "oil": 100, "food": 260 },
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.94, "defenseMult": 0.98, "tankMult": 0.88, "commandEfficiency": 0.92, "supplyMult": 0.92 },
+      "armies": [
+        { "name": "Macar Honvéd 1. Ordu", "provinceId": "hun_budapest", "units": { "infantry": 12, "tank": 1, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 86, "supply": 86, "readiness": 74 },
+        { "name": "Doğu Kolordusu", "provinceId": "hun_debrecen", "units": { "infantry": 6, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 16, "morale": 84, "supply": 84, "readiness": 72 }
+      ]
+    },
+    "BUL": {
+      "money": 18000,
+      "manpower": 42000,
+      "maxManpower": 105000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 6,
+      "civilianRatio": 0.56,
+      "researchSlots": 1,
+      "mobilizationRate": 0.12,
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.92, "defenseMult": 1.0, "commandEfficiency": 0.92, "supplyMult": 0.9 },
+      "armies": [
+        { "name": "Bulgaristan 1. Ordu", "provinceId": "bul_sofia", "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 16, "morale": 85, "supply": 86, "readiness": 72 },
+        { "name": "Karadeniz Tümeni", "provinceId": "bul_varna", "units": { "infantry": 5, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 84, "readiness": 70 }
+      ]
+    },
+    "SER": {
+      "money": 23000,
+      "manpower": 64000,
+      "maxManpower": 170000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 8,
+      "civilianRatio": 0.56,
+      "researchSlots": 1,
+      "mobilizationRate": 0.1,
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.9, "defenseMult": 1.02, "commandEfficiency": 0.86, "supplyMult": 0.86, "commandPenalty": 0.06 },
+      "armies": [
+        { "name": "Yugoslav Kraliyet Ordusu", "provinceId": "ser_belgrade", "units": { "infantry": 15, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 15, "morale": 82, "supply": 82, "readiness": 66 },
+        { "name": "Güney Sınır Kolordusu", "provinceId": "ser_nis", "units": { "infantry": 8, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 80, "supply": 80, "readiness": 62 }
+      ]
+    },
+    "NED": {
+      "money": 32000,
+      "manpower": 40000,
+      "maxManpower": 110000,
+      "diplomacyPoints": 36,
+      "factoryTarget": 12,
+      "civilianRatio": 0.65,
+      "researchSlots": 2,
+      "mobilizationRate": 0.08,
+      "researchedTechs": ["inf_1", "art_1", "navy_destroyer"],
+      "doctrine": { "attackMult": 0.86, "defenseMult": 1.0, "commandEfficiency": 0.86, "supplyMult": 0.94, "commandPenalty": 0.05 },
+      "armies": [
+        { "name": "Hollanda Saha Ordusu", "provinceId": "ned_amsterdam", "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 1 }, "experience": 12, "morale": 80, "supply": 90, "readiness": 56 }
+      ],
+      "fleets": [
+        {
+          "name": "Hollanda Kraliyet Filosu",
+          "provinceId": "ned_rotterdam",
+          "ships": [
+            { "type": "cruiser", "name": "HNLMS De Ruyter" },
+            { "type": "destroyer", "name": "HNLMS Piet Hein" },
+            { "type": "submarine", "name": "O 16" },
+            { "type": "transport", "name": "Rotterdam Nakliye" }
+          ]
+        }
+      ]
+    },
+    "BEL": {
+      "money": 28000,
+      "manpower": 44000,
+      "maxManpower": 110000,
+      "diplomacyPoints": 34,
+      "factoryTarget": 12,
+      "civilianRatio": 0.58,
+      "researchSlots": 2,
+      "mobilizationRate": 0.09,
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.86, "defenseMult": 1.04, "commandEfficiency": 0.86, "supplyMult": 0.92, "commandPenalty": 0.04 },
+      "armies": [
+        { "name": "Belçika Kraliyet Ordusu", "provinceId": "bel_brussels", "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 82, "supply": 88, "readiness": 60 },
+        { "name": "Meuse & Eben-Emael Hattı", "provinceId": "bel_liege", "units": { "infantry": 6, "tank": 0, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 88, "readiness": 62 }
+      ],
+      "provinceBuildings": { "bel_liege": { "military_base": 1 } }
+    },
+    "DEN": {
+      "money": 20000,
+      "manpower": 22000,
+      "maxManpower": 55000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 6,
+      "civilianRatio": 0.72,
+      "researchSlots": 1,
+      "mobilizationRate": 0.07,
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.82, "defenseMult": 0.88, "commandEfficiency": 0.84, "commandPenalty": 0.08 },
+      "armies": [
+        { "name": "Danimarka Garnizonu", "provinceId": "den_copenhagen", "units": { "infantry": 4, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 10, "morale": 76, "supply": 88, "readiness": 46 }
+      ]
+    },
+    "NOR": {
+      "money": 22000,
+      "manpower": 26000,
+      "maxManpower": 65000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 7,
+      "civilianRatio": 0.68,
+      "researchSlots": 1,
+      "mobilizationRate": 0.09,
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.85, "defenseMult": 1.05, "commandEfficiency": 0.86, "supplyMult": 0.9 },
+      "armies": [
+        { "name": "Norveç 1. Tümeni", "provinceId": "nor_oslo", "units": { "infantry": 6, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 86, "readiness": 52 },
+        { "name": "Narvik Kuzey Müfrezesi", "provinceId": "nor_narvik", "units": { "infantry": 4, "tank": 0, "antitank": 0, "artillery": 0, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 82, "readiness": 52 }
+      ],
+      "fleets": [
+        { "name": "Norveç Kıyı Filosu", "provinceId": "nor_oslo", "ships": [{ "type": "destroyer", "name": "HNoMS Sleipner" }, { "type": "transport", "name": "Oslo Nakliye" }] }
+      ]
+    },
+    "SWE": {
+      "money": 32000,
+      "manpower": 42000,
+      "maxManpower": 115000,
+      "diplomacyPoints": 36,
+      "factoryTarget": 12,
+      "civilianRatio": 0.56,
+      "researchSlots": 2,
+      "mobilizationRate": 0.14,
+      "resources": { "iron": 620, "oil": 110, "food": 260 },
+      "researchedTechs": ["inf_1", "art_1", "air_fighter_1", "eco_1"],
+      "doctrine": { "attackMult": 0.94, "defenseMult": 1.1, "commandEfficiency": 0.98, "supplyMult": 1.0 },
+      "armies": [
+        { "name": "İsveç Merkez Ordusu", "provinceId": "swe_stockholm", "units": { "infantry": 10, "tank": 1, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 1 }, "experience": 20, "morale": 90, "supply": 94, "readiness": 74 },
+        { "name": "Göteborg Kıyı Kolordusu", "provinceId": "swe_gothenburg", "units": { "infantry": 6, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 88, "supply": 92, "readiness": 72 }
+      ],
+      "airWings": [{ "type": "fighter", "provinceId": "swe_stockholm", "count": 7, "mission": "air_superiority", "targetProvinceId": "swe_stockholm" }]
+    },
+    "SWI": {
+      "money": 34000,
+      "manpower": 40000,
+      "maxManpower": 95000,
+      "diplomacyPoints": 35,
+      "factoryTarget": 10,
+      "civilianRatio": 0.64,
+      "researchSlots": 2,
+      "mobilizationRate": 0.2,
+      "researchedTechs": ["inf_1", "art_1", "infra_forts"],
+      "doctrine": { "attackMult": 0.9, "defenseMult": 1.24, "commandEfficiency": 1.04, "supplyMult": 1.02 },
+      "armies": [
+        { "name": "İsviçre Alp Reduit Ordusu", "provinceId": "swi_bern", "units": { "infantry": 12, "tank": 0, "antitank": 2, "artillery": 2, "motorized": 0, "antiair": 1 }, "experience": 24, "morale": 92, "supply": 96, "readiness": 84 }
+      ],
+      "provinceBuildings": { "swi_bern": { "military_base": 2 } }
+    },
+    "ESP": {
+      "money": 26000,
+      "manpower": 82000,
+      "maxManpower": 220000,
+      "diplomacyPoints": 34,
+      "factoryTarget": 13,
+      "civilianRatio": 0.56,
+      "researchSlots": 1,
+      "mobilizationRate": 0.11,
+      "stability": 64,
+      "researchedTechs": ["inf_1", "art_1", "air_fighter_1"],
+      "doctrine": { "attackMult": 0.94, "defenseMult": 1.02, "tankMult": 0.86, "commandEfficiency": 0.9, "supplyMult": 0.82, "commandPenalty": 0.05 },
+      "unlockedCommanders": [{ "id": "cmd_esp_franco", "level": 2, "assignToArmyIndex": 0 }],
+      "armies": [
+        { "name": "Ejército del Centro (Madrid)", "provinceId": "esp_madrid", "units": { "infantry": 18, "tank": 1, "antitank": 1, "artillery": 3, "motorized": 0, "antiair": 0 }, "experience": 32, "morale": 82, "supply": 78, "readiness": 76 },
+        { "name": "Katalonya Kolordusu", "provinceId": "esp_barcelona", "units": { "infantry": 10, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 26, "morale": 80, "supply": 78, "readiness": 72 }
+      ],
+      "fleets": [
+        { "name": "Armada Española", "provinceId": "esp_sevilla", "ships": [{ "type": "cruiser", "name": "Canarias" }, { "type": "destroyer", "name": "Churruca" }, { "type": "transport", "name": "Endülüs Nakliye" }] }
+      ]
+    },
+    "POR": {
+      "money": 20000,
+      "manpower": 32000,
+      "maxManpower": 85000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 6,
+      "civilianRatio": 0.65,
+      "researchSlots": 1,
+      "mobilizationRate": 0.1,
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.88, "defenseMult": 0.96, "commandEfficiency": 0.88 },
+      "armies": [
+        { "name": "Portekiz Merkez Tümeni", "provinceId": "por_lisbon", "units": { "infantry": 8, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 86, "readiness": 66 }
+      ],
+      "fleets": [
+        { "name": "Marinha Portuguesa", "provinceId": "por_lisbon", "ships": [{ "type": "destroyer", "name": "NRP Vouga" }, { "type": "transport", "name": "Lizbon Nakliye" }] }
+      ]
+    },
+    "CZE": {
+      "money": 28000,
+      "manpower": 54000,
+      "maxManpower": 135000,
+      "diplomacyPoints": 34,
+      "factoryTarget": 15,
+      "civilianRatio": 0.45,
+      "researchSlots": 2,
+      "mobilizationRate": 0.16,
+      "researchedTechs": ["inf_1", "tank_1", "art_1", "infra_forts", "eco_1"],
+      "doctrine": { "attackMult": 0.95, "defenseMult": 1.12, "tankMult": 0.96, "commandEfficiency": 0.98, "supplyMult": 0.98 },
+      "armies": [
+        { "name": "Československá Armáda (Bohemya)", "provinceId": "cze_prague", "units": { "infantry": 15, "tank": 2, "antitank": 2, "artillery": 3, "motorized": 1, "antiair": 1 }, "experience": 24, "morale": 88, "supply": 92, "readiness": 78 },
+        { "name": "Moravya Kolordusu", "provinceId": "cze_brno", "units": { "infantry": 9, "tank": 1, "antitank": 1, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 22, "morale": 86, "supply": 90, "readiness": 76 }
+      ],
+      "provinceBuildings": { "cze_prague": { "military_base": 2 } }
+    },
+    "SLO_SK": {
+      "money": 15000,
+      "manpower": 20000,
+      "maxManpower": 52000,
+      "diplomacyPoints": 25,
+      "factoryTarget": 4,
+      "civilianRatio": 0.56,
+      "researchSlots": 1,
+      "mobilizationRate": 0.14,
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.9, "defenseMult": 0.95, "commandEfficiency": 0.88 },
+      "armies": [
+        { "name": "Slovak Hızlı Tümeni", "provinceId": "svk_bratislava", "units": { "infantry": 6, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 82, "supply": 84, "readiness": 72 }
+      ]
+    },
+    "AUS": {
+      "money": 21000,
+      "manpower": 30000,
+      "maxManpower": 78000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 8,
+      "civilianRatio": 0.56,
+      "researchSlots": 1,
+      "mobilizationRate": 0.13,
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.94, "defenseMult": 1.02, "commandEfficiency": 0.94 },
+      "armies": [
+        { "name": "Österreichisches Bundesheer", "provinceId": "aus_vienna", "units": { "infantry": 10, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 86, "supply": 88, "readiness": 74 }
+      ]
+    },
+    "IRN": {
+      "money": 20000,
+      "manpower": 52000,
+      "maxManpower": 150000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 8,
+      "civilianRatio": 0.6,
+      "researchSlots": 1,
+      "mobilizationRate": 0.1,
+      "resources": { "iron": 160, "oil": 480, "food": 240 },
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.86, "defenseMult": 0.96, "commandEfficiency": 0.86, "supplyMult": 0.85, "commandPenalty": 0.05 },
+      "unlockedCommanders": [{ "id": "cmd_irn_razmara", "level": 2, "assignToArmyIndex": 0 }],
+      "armies": [
+        { "name": "İran İmparatorluk Ordusu", "provinceId": "irn_tehran", "units": { "infantry": 11, "tank": 0, "antitank": 0, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 82, "supply": 82, "readiness": 68 },
+        { "name": "Kuzeybatı Tümeni", "provinceId": "irn_tabriz", "units": { "infantry": 5, "tank": 0, "antitank": 0, "artillery": 0, "motorized": 0, "antiair": 0 }, "experience": 12, "morale": 80, "supply": 78, "readiness": 64 }
+      ]
+    },
+    "IRQ": {
+      "money": 17000,
+      "manpower": 26000,
+      "maxManpower": 72000,
+      "diplomacyPoints": 26,
+      "factoryTarget": 4,
+      "civilianRatio": 0.62,
+      "researchSlots": 1,
+      "mobilizationRate": 0.1,
+      "resources": { "iron": 100, "oil": 360, "food": 160 },
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.85, "defenseMult": 0.94, "commandEfficiency": 0.84, "supplyMult": 0.84, "commandPenalty": 0.06 },
+      "armies": [
+        { "name": "Irak Kraliyet Ordusu", "provinceId": "irq_baghdad", "units": { "infantry": 7, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 12, "morale": 80, "supply": 80, "readiness": 66 }
+      ]
+    },
+    "EGY": {
+      "money": 20000,
+      "manpower": 48000,
+      "maxManpower": 140000,
+      "diplomacyPoints": 28,
+      "factoryTarget": 7,
+      "civilianRatio": 0.64,
+      "researchSlots": 1,
+      "mobilizationRate": 0.1,
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.85, "defenseMult": 0.94, "commandEfficiency": 0.84, "supplyMult": 0.86, "commandPenalty": 0.06 },
+      "unlockedCommanders": [{ "id": "cmd_egy_naguib", "level": 1, "assignToArmyIndex": 0 }],
+      "armies": [
+        { "name": "Mısır Nil Ordusu", "provinceId": "egy_cairo", "units": { "infantry": 9, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 12, "morale": 80, "supply": 84, "readiness": 64 }
+      ]
+    },
+    "IND": {
+      "money": 44000,
+      "manpower": 260000,
+      "maxManpower": 850000,
+      "diplomacyPoints": 36,
+      "factoryTarget": 22,
+      "civilianRatio": 0.58,
+      "researchSlots": 2,
+      "mobilizationRate": 0.1,
+      "resources": { "iron": 420, "oil": 140, "food": 720 },
+      "researchedTechs": ["inf_1", "art_1", "eco_1"],
+      "doctrine": { "attackMult": 0.92, "defenseMult": 0.98, "commandEfficiency": 0.92, "supplyMult": 0.92 },
+      "armies": [
+        { "name": "British Indian Army (Delhi)", "provinceId": "ind_delhi", "units": { "infantry": 20, "tank": 1, "antitank": 1, "artillery": 3, "motorized": 1, "antiair": 0 }, "experience": 22, "morale": 88, "supply": 86, "readiness": 74 },
+        { "name": "Bengal & Doğu Kolordusu", "provinceId": "ind_calcutta", "units": { "infantry": 12, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 86, "supply": 84, "readiness": 70 }
+      ],
+      "fleets": [
+        { "name": "Royal Indian Navy", "provinceId": "ind_bombay", "ships": [{ "type": "destroyer", "name": "HMIS Sutlej" }, { "type": "transport", "name": "Hint Okyanusu Nakliye" }] }
+      ]
+    },
+    "CAN": {
+      "money": 36000,
+      "manpower": 48000,
+      "maxManpower": 140000,
+      "diplomacyPoints": 38,
+      "factoryTarget": 16,
+      "civilianRatio": 0.62,
+      "researchSlots": 2,
+      "mobilizationRate": 0.11,
+      "resources": { "iron": 460, "oil": 280, "food": 520 },
+      "researchedTechs": ["inf_1", "art_1", "air_fighter_1", "navy_destroyer", "eco_1"],
+      "doctrine": { "attackMult": 0.96, "defenseMult": 1.02, "airMult": 1.06, "commandEfficiency": 0.98, "supplyMult": 1.04 },
+      "armies": [
+        { "name": "1st Canadian Infantry Division", "provinceId": "can_ottawa", "units": { "infantry": 8, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 1, "antiair": 0 }, "experience": 18, "morale": 90, "supply": 94, "readiness": 66 }
+      ],
+      "airWings": [{ "type": "fighter", "provinceId": "can_ottawa", "count": 8, "mission": "air_superiority", "targetProvinceId": "can_ottawa" }],
+      "fleets": [
+        { "name": "Royal Canadian Navy", "provinceId": "can_montreal", "ships": [{ "type": "destroyer", "name": "HMCS Saguenay" }, { "type": "destroyer", "name": "HMCS Skeena" }, { "type": "transport", "name": "Kuzey Atlantik Nakliye" }] }
+      ]
+    },
+    "AST": {
+      "money": 32000,
+      "manpower": 42000,
+      "maxManpower": 110000,
+      "diplomacyPoints": 36,
+      "factoryTarget": 12,
+      "civilianRatio": 0.62,
+      "researchSlots": 2,
+      "mobilizationRate": 0.12,
+      "researchedTechs": ["inf_1", "art_1", "navy_cruiser"],
+      "doctrine": { "attackMult": 0.98, "defenseMult": 1.04, "commandEfficiency": 0.98, "supplyMult": 1.0 },
+      "unlockedCommanders": [{ "id": "cmd_ast_blamey", "level": 2, "assignToArmyIndex": 0 }],
+      "armies": [
+        { "name": "Second AIF (Avustralya Sefer Kuvveti)", "provinceId": "ast_canberra", "units": { "infantry": 8, "tank": 0, "antitank": 1, "artillery": 2, "motorized": 1, "antiair": 0 }, "experience": 20, "morale": 92, "supply": 92, "readiness": 70 }
+      ],
+      "fleets": [
+        { "name": "Royal Australian Navy", "provinceId": "ast_melbourne", "ships": [{ "type": "cruiser", "name": "HMAS Sydney" }, { "type": "destroyer", "name": "HMAS Stuart" }, { "type": "transport", "name": "Pasifik Nakliye" }] }
+      ]
+    },
+    "NZL": {
+      "money": 18000,
+      "manpower": 20000,
+      "maxManpower": 48000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 5,
+      "civilianRatio": 0.68,
+      "researchSlots": 1,
+      "mobilizationRate": 0.12,
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.96, "defenseMult": 1.02, "commandEfficiency": 0.96 },
+      "armies": [
+        { "name": "2nd New Zealand Expeditionary Force", "provinceId": "nzl_wellington", "units": { "infantry": 4, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 92, "supply": 92, "readiness": 68 }
+      ]
+    },
+    "ZAF": {
+      "money": 24000,
+      "manpower": 38000,
+      "maxManpower": 98000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 8,
+      "civilianRatio": 0.64,
+      "researchSlots": 1,
+      "mobilizationRate": 0.11,
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.94, "defenseMult": 1.0, "commandEfficiency": 0.94 },
+      "armies": [
+        { "name": "Union Defence Force", "provinceId": "zaf_pretoria", "units": { "infantry": 7, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 1, "antiair": 0 }, "experience": 16, "morale": 88, "supply": 90, "readiness": 66 }
+      ]
+    },
+    "BRA": {
+      "money": 28000,
+      "manpower": 95000,
+      "maxManpower": 260000,
+      "diplomacyPoints": 34,
+      "factoryTarget": 14,
+      "civilianRatio": 0.68,
+      "researchSlots": 2,
+      "mobilizationRate": 0.08,
+      "researchedTechs": ["inf_1", "art_1"],
+      "doctrine": { "attackMult": 0.9, "defenseMult": 0.96, "commandEfficiency": 0.88 },
+      "unlockedCommanders": [{ "id": "cmd_bra_mascarenhas", "level": 2, "assignToArmyIndex": 0 }],
+      "armies": [
+        { "name": "Exército Brasileiro (Rio)", "provinceId": "bra_rio", "units": { "infantry": 12, "tank": 0, "antitank": 0, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 86, "readiness": 60 },
+        { "name": "São Paulo Kolordusu", "provinceId": "bra_sao_paulo", "units": { "infantry": 8, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 12, "morale": 82, "supply": 86, "readiness": 58 }
+      ],
+      "fleets": [
+        { "name": "Marinha do Brasil", "provinceId": "bra_rio", "ships": [{ "type": "battleship", "name": "Minas Geraes" }, { "type": "destroyer", "name": "Maranhão" }, { "type": "transport", "name": "Atlantik Nakliye" }] }
+      ]
+    },
+    "MEX": {
+      "money": 22000,
+      "manpower": 52000,
+      "maxManpower": 150000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 9,
+      "civilianRatio": 0.68,
+      "researchSlots": 1,
+      "mobilizationRate": 0.08,
+      "resources": { "iron": 220, "oil": 420, "food": 260 },
+      "researchedTechs": ["inf_1"],
+      "doctrine": { "attackMult": 0.88, "defenseMult": 0.96, "commandEfficiency": 0.86 },
+      "armies": [
+        { "name": "Ejército Mexicano", "provinceId": "mex_city", "units": { "infantry": 10, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 82, "supply": 84, "readiness": 62 }
+      ]
+    },
+    "ARG": {
+      "money": 25000,
+      "manpower": 46000,
+      "maxManpower": 130000,
+      "diplomacyPoints": 32,
+      "factoryTarget": 10,
+      "civilianRatio": 0.68,
+      "researchSlots": 1,
+      "mobilizationRate": 0.09,
+      "researchedTechs": ["inf_1", "navy_cruiser"],
+      "doctrine": { "attackMult": 0.9, "defenseMult": 0.96, "commandEfficiency": 0.88 },
+      "armies": [
+        { "name": "Ejército Argentino", "provinceId": "arg_buenos_aires", "units": { "infantry": 10, "tank": 0, "antitank": 0, "artillery": 2, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 88, "readiness": 64 }
+      ],
+      "fleets": [
+        { "name": "Armada Argentina", "provinceId": "arg_buenos_aires", "ships": [{ "type": "battleship", "name": "ARA Rivadavia" }, { "type": "cruiser", "name": "ARA Almirante Brown" }, { "type": "transport", "name": "Güney Atlantik Nakliye" }] }
+      ]
+    },
+    "EST": {
+      "money": 14000,
+      "manpower": 18000,
+      "maxManpower": 45000,
+      "diplomacyPoints": 28,
+      "factoryTarget": 3,
+      "mobilizationRate": 0.14,
+      "researchedTechs": ["inf_1"],
+      "armies": [{ "name": "Estonya Savunma Birliği", "provinceId": "est_tallinn", "units": { "infantry": 4, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 86, "supply": 86, "readiness": 72 }]
+    },
+    "LAT": {
+      "money": 15000,
+      "manpower": 20000,
+      "maxManpower": 52000,
+      "diplomacyPoints": 28,
+      "factoryTarget": 3,
+      "mobilizationRate": 0.14,
+      "researchedTechs": ["inf_1"],
+      "armies": [{ "name": "Letonya Ordusu", "provinceId": "lat_riga", "units": { "infantry": 5, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 86, "supply": 86, "readiness": 72 }]
+    },
+    "LIT": {
+      "money": 15000,
+      "manpower": 22000,
+      "maxManpower": 56000,
+      "diplomacyPoints": 28,
+      "factoryTarget": 4,
+      "mobilizationRate": 0.13,
+      "researchedTechs": ["inf_1"],
+      "armies": [{ "name": "Litvanya Ordusu", "provinceId": "lit_vilnius", "units": { "infantry": 5, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 84, "readiness": 70 }]
+    },
+    "IRE": {
+      "money": 16000,
+      "manpower": 18000,
+      "maxManpower": 45000,
+      "diplomacyPoints": 30,
+      "factoryTarget": 4,
+      "mobilizationRate": 0.08,
+      "researchedTechs": ["inf_1"],
+      "armies": [{ "name": "İrlanda Savunma Kuvvetleri", "provinceId": "ire_dublin", "units": { "infantry": 4, "tank": 0, "antitank": 0, "artillery": 0, "motorized": 0, "antiair": 0 }, "experience": 12, "morale": 84, "supply": 88, "readiness": 60 }]
+    },
+    "SAU": {
+      "money": 16000,
+      "manpower": 24000,
+      "maxManpower": 65000,
+      "diplomacyPoints": 26,
+      "factoryTarget": 4,
+      "mobilizationRate": 0.09,
+      "resources": { "iron": 90, "oil": 420, "food": 130 },
+      "researchedTechs": [],
+      "armies": [{ "name": "Suudi Çöl Kuvvetleri", "provinceId": "sau_riyadh", "units": { "infantry": 6, "tank": 0, "antitank": 0, "artillery": 0, "motorized": 0, "antiair": 0 }, "experience": 10, "morale": 84, "supply": 80, "readiness": 64 }]
+    },
+    "ETH": {
+      "money": 14000,
+      "manpower": 36000,
+      "maxManpower": 100000,
+      "diplomacyPoints": 24,
+      "factoryTarget": 3,
+      "mobilizationRate": 0.1,
+      "researchedTechs": [],
+      "armies": [{ "name": "Etiyopya Direniş Ordusu", "provinceId": "eth_addis", "units": { "infantry": 9, "tank": 0, "antitank": 0, "artillery": 0, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 86, "supply": 76, "readiness": 72 }]
+    },
+    "THA": {
+      "money": 18000,
+      "manpower": 38000,
+      "maxManpower": 110000,
+      "diplomacyPoints": 28,
+      "factoryTarget": 5,
+      "mobilizationRate": 0.12,
+      "researchedTechs": ["inf_1"],
+      "armies": [{ "name": "Siyam Kraliyet Ordusu", "provinceId": "tha_bangkok", "units": { "infantry": 9, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 14, "morale": 84, "supply": 84, "readiness": 72 }]
+    },
+    "MON": {
+      "money": 13000,
+      "manpower": 20000,
+      "maxManpower": 50000,
+      "diplomacyPoints": 24,
+      "factoryTarget": 2,
+      "mobilizationRate": 0.12,
+      "researchedTechs": ["inf_1"],
+      "armies": [{ "name": "Moğol Halk Ordusu", "provinceId": "mon_ulaanbaatar", "units": { "infantry": 6, "tank": 0, "antitank": 0, "artillery": 1, "motorized": 0, "antiair": 0 }, "experience": 18, "morale": 86, "supply": 82, "readiness": 74 }]
+    },
+    "AFG": {
+      "money": 13000,
+      "manpower": 26000,
+      "maxManpower": 75000,
+      "diplomacyPoints": 24,
+      "factoryTarget": 2,
+      "mobilizationRate": 0.09,
+      "researchedTechs": [],
+      "armies": [{ "name": "Afgan Kraliyet Ordusu", "provinceId": "afg_kabul", "units": { "infantry": 7, "tank": 0, "antitank": 0, "artillery": 0, "motorized": 0, "antiair": 0 }, "experience": 12, "morale": 82, "supply": 78, "readiness": 66 }]
+    }
+  }
+}

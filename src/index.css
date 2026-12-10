@@ -1,0 +1,403 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Oswald', system-ui, sans-serif;
+    --font-sans: 'Inter', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+
+    /* Genelkurmay Harekât Masası Surface Palette */
+    --bg-0: #0A0E14;
+    --bg-1: #101722;
+    --bg-2: #172131;
+    --bg-3: #1F2C40;
+
+    /* Borders & Brass Highlights */
+    --line: #2A3850;
+    --line-gold: #6B5A2E;
+    --gold: #D4AF4F;
+    --gold-hi: #F0CD73;
+
+    /* Typography Hierarchy (>=4.5:1 AA contrast on bg-1/bg-2) */
+    --text-1: #EEF1F6;
+    --text-2: #A9B4C6;
+    --text-3: #8391A8;
+
+    /* Semantic Status Colors */
+    --ok: #4FCB8A;
+    --bad: #E5645B;
+    --warn: #F0A94A;
+    --info: #5BA8F0;
+
+    /* Per-Menu Accent Tokens */
+    --accent-diplomacy: #5BA8F0;
+    --accent-economy: #D4AF4F;
+    --accent-government: #A98BE8;
+    --accent-research: #4FD1C5;
+    --accent-production: #F0A94A;
+    --accent-navy: #3E8EDE;
+    --accent-air: #8FD3FF;
+    --accent-intel: #6FCF97;
+    --accent-army: #D4AF4F;
+
+    /* Legacy Aliases */
+    --cmd-bg-0: #0A0E14;
+    --cmd-bg-1: #101722;
+    --cmd-bg-2: #172131;
+    --cmd-border: #2A3850;
+    --cmd-brass: #D4AF4F;
+    --cmd-crimson: #9A2B36;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 13px;
+    background-color: var(--bg-0);
+    color: var(--text-1);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-shadow {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.88);
+}
+
+/* Tactical Cartography Grid & Archival Paper Texture */
+.ops-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(42, 56, 80, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(42, 56, 80, 0.14) 1px, transparent 1px),
+    radial-gradient(circle at 18% 0%, rgba(212, 175, 79, 0.045), transparent 55%);
+  background-size: 28px 28px, 28px 28px, 100% 100%;
+}
+
+/* Primary Operations Table Surfaces */
+.cmd-panel {
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.72),
+    0 4px 16px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05),
+    inset 0 0 28px rgba(10, 14, 20, 0.45);
+}
+
+.cmd-bar {
+  background: rgba(16, 23, 34, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--line);
+  box-shadow:
+    0 10px 26px rgba(0, 0, 0, 0.54),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.cmd-tile {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.38);
+}
+
+.cmd-tile-active {
+  background: rgba(31, 44, 64, 0.95);
+  border: 1px solid var(--gold);
+  box-shadow: 0 4px 16px rgba(212, 175, 79, 0.18);
+}
+
+/* Legacy Aliases kept for backwards compatibility */
+.hud-pill {
+  background: rgba(16, 23, 34, 0.94);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.52);
+}
+
+.hud-tile {
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.38);
+}
+
+.hud-tile-active {
+  background: rgba(31, 44, 64, 0.95);
+  border: 1px solid var(--gold);
+  box-shadow: 0 4px 16px rgba(212, 175, 79, 0.18);
+}
+
+/* Brass Corner Brackets Helper */
+.brass-corner {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  z-index: 15;
+}
+.brass-corner-tl {
+  top: 0;
+  left: 0;
+  border-top: 1.5px solid var(--gold);
+  border-left: 1.5px solid var(--gold);
+}
+.brass-corner-tr {
+  top: 0;
+  right: 0;
+  border-top: 1.5px solid var(--gold);
+  border-right: 1.5px solid var(--gold);
+}
+.brass-corner-bl {
+  bottom: 0;
+  left: 0;
+  border-bottom: 1.5px solid var(--gold);
+  border-left: 1.5px solid var(--gold);
+}
+.brass-corner-br {
+  bottom: 0;
+  right: 0;
+  border-bottom: 1.5px solid var(--gold);
+  border-right: 1.5px solid var(--gold);
+}
+
+@keyframes panelPopIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes drawerSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(-10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bannerDrop {
+  0% {
+    opacity: 0;
+    transform: translateY(-6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes screenFlash {
+  0% {
+    opacity: 0.72;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes toastSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateX(18px) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+@keyframes deltaPopUp {
+  0% {
+    opacity: 0;
+    transform: translateY(4px) scale(0.94);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-2px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-5px) scale(0.96);
+  }
+}
+
+@keyframes techPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 1px rgba(212, 175, 79, 0.35), 0 0 12px rgba(212, 175, 79, 0.14);
+  }
+  50% {
+    box-shadow: 0 0 0 2px rgba(240, 205, 115, 0.65), 0 0 20px rgba(212, 175, 79, 0.32);
+  }
+}
+
+@keyframes cableFlow {
+  0% {
+    stroke-dashoffset: 24;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes radarSweep {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-panel-in {
+  animation: panelPopIn 200ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-drawer-in {
+  animation: drawerSlideIn 160ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-banner-in {
+  animation: bannerDrop 150ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-toast-in {
+  animation: toastSlideIn 210ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-delta-pop {
+  animation: deltaPopUp 950ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-screen-flash {
+  animation: screenFlash 520ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-tech-pulse {
+  animation: techPulse 2.2s ease-in-out infinite;
+}
+
+.animate-cable-flow {
+  animation: cableFlow 1.8s linear infinite;
+}
+
+.animate-radar-sweep {
+  animation: radarSweep 4.2s linear infinite;
+}
+
+.ui-btn-feedback {
+  transition:
+    transform 110ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 140ms ease,
+    border-color 140ms ease,
+    color 140ms ease,
+    filter 140ms ease;
+}
+
+.ui-btn-feedback:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+[data-anim='off'] .animate-panel-in,
+[data-anim='off'] .animate-drawer-in,
+[data-anim='off'] .animate-banner-in,
+[data-anim='off'] .animate-toast-in,
+[data-anim='off'] .animate-delta-pop,
+[data-anim='off'] .animate-screen-flash,
+[data-anim='off'] .animate-tech-pulse,
+[data-anim='off'] .animate-cable-flow,
+[data-anim='off'] .animate-radar-sweep {
+  animation: none !important;
+}
+
+[data-anim='off'] *,
+[data-anim='off'] *::before,
+[data-anim='off'] *::after {
+  transition-duration: 0ms !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-panel-in,
+  .animate-drawer-in,
+  .animate-banner-in,
+  .animate-toast-in,
+  .animate-delta-pop,
+  .animate-screen-flash,
+  .animate-tech-pulse,
+  .animate-cable-flow,
+  .animate-radar-sweep {
+    animation: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-0);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--line);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--line-gold);
+}
+
+/* Hide scrollbars utility for compact HUD bar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+input[type='range'].ec-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: var(--bg-0);
+  height: 6px;
+  border-radius: 3px;
+  border: 1px solid var(--line);
+  cursor: pointer;
+}
+
+input[type='range'].ec-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--gold);
+  border: 1px solid var(--bg-0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+  transition: transform 120ms ease, background-color 120ms;
+}
+
+input[type='range'].ec-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: var(--gold-hi);
+}

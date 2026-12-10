@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "hist_ww2_anglo_french_guarantee",
+    "title": "İngiltere ve Fransa’nın Polonya Garantisi: Savaş İlanı",
+    "subtitle": "Tarihsel Dönüm Noktası · 3 Eylül 1939",
+    "historicalDateLabel": "3 Eylül 1939",
+    "description": "Polonya sınırındaki taarruzun durdurulmaması üzerine Londra ve Paris verilen ültimatomun süresini doldurdu. Batılı Müttefikler Avrupa genelinde savaş durumuna geçiyor.",
+    "adaptiveTitle": "Batılı Güçlerin Doğu Avrupa Müdahalesi",
+    "adaptiveDescription": "Doğu Avrupa’daki askerî kriz üzerine Londra ve Paris güvenlik garantilerini devreye sokma kararıyla karşı karşıya.",
+    "triggerDay": 2,
+    "expiryDay": 25,
+    "uiCategory": "diplomacy",
+    "importance": "critical",
+    "targetCountryIds": ["UK", "FRA", "GER"],
+    "aiChoiceId": "honor_polish_guarantee",
+    "defaultChoiceId": "honor_polish_guarantee",
+    "condition": {
+      "allCountriesAlive": ["GER", "POL", "UK", "FRA"],
+      "requireAtWar": ["GER", "POL"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "UK",
+      "declareWarWithId": "GER",
+      "formAllianceWithId": "FRA"
+    },
+    "choices": [
+      {
+        "id": "honor_polish_guarantee",
+        "label": "Güvenlik Garantisini Uygula ve Seferberliğe Geç",
+        "summary": "Londra ve Paris antlaşma yükümlülüklerini yerine getirerek savaşa katılır.",
+        "effectsLabel": ["İttifak Dayanışması", "Ordu Hazırlığı +6", "SG +10"],
+        "outcomes": {
+          "armyReadinessDelta": 6,
+          "ppDelta": 10,
+          "dpDelta": 8,
+          "declareWarWithId": "GER"
+        }
+      },
+      {
+        "id": "limit_to_diplomatic_protest",
+        "label": "Sınırlı Abluka ve Diplomatik Nota ile Yetin",
+        "summary": "Doğrudan sıcak çatışmadan kaçınılır; müttefik prestiji sarsılır.",
+        "effectsLabel": ["DP -14", "İstikrar -4", "Hazine +4.000"],
+        "outcomes": {
+          "dpDelta": -14,
+          "stabilityDelta": -4,
+          "moneyDelta": 4000
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_eastern_poland_protocol",
+    "title": "Doğu Polonya Harekâtı ve Gizli Protokol",
+    "subtitle": "Tarihsel Sınır Düzenlemesi · 17 Eylül 1939",
+    "historicalDateLabel": "17 Eylül 1939",
+    "description": "Sovyet kızıl birlikleri doğu sınırından ilerleyerek Polonya’nın doğu eyaletlerinde denetim kurmaya hazırlanıyor.",
+    "adaptiveTitle": "Doğu Sınırlarında Askerî Nüfuz Hamlesi",
+    "adaptiveDescription": "Doğu Avrupa’daki güç boşluğu Moskova’yı sınır hattını ileri çekmeye yöneltiyor.",
+    "triggerDay": 16,
+    "expiryDay": 45,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["RUS", "GER", "POL"],
+    "aiChoiceId": "execute_eastern_protocol",
+    "defaultChoiceId": "diplomatic_buffer_zone",
+    "condition": {
+      "allCountriesAlive": ["RUS", "GER", "POL"],
+      "requireNotAtWar": ["RUS", "GER"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "RUS",
+      "nonAggressionWithId": "GER",
+      "directWarWithId": "POL",
+      "transferProvinces": {
+        "fromId": "POL",
+        "toId": "RUS",
+        "provinceIds": ["pol_lwow"]
+      }
+    },
+    "choices": [
+      {
+        "id": "execute_eastern_protocol",
+        "label": "Doğu Hattını Güvenceye Al ve Saldırmazlığı Koru",
+        "summary": "Sovyetler doğu tampon hattını devralır ve doğu cephesinden taarruza geçer; Alman-Sovyet saldırmazlığı sürer.",
+        "effectsLabel": ["Polonya’ya Doğu Taarruzu", "Saldırmazlık Paktı", "Tampon Bölge", "DP -6"],
+        "outcomes": {
+          "nonAggressionWithId": "GER",
+          "directWarWithId": "POL",
+          "dpDelta": -6,
+          "armyReadinessDelta": 5,
+          "transferProvinces": {
+            "fromId": "POL",
+            "toId": "RUS",
+            "provinceIds": ["pol_lwow"]
+          }
+        }
+      },
+      {
+        "id": "diplomatic_buffer_zone",
+        "label": "Sınırda Silahlı Gözlemle Yetin",
+        "summary": "Doğrudan toprak ilhakı yapılmadan savunma hattı tahkim edilir.",
+        "effectsLabel": ["İstikrar +4", "Ordu Morali +4", "SG +6"],
+        "outcomes": {
+          "stabilityDelta": 4,
+          "armyMoraleDelta": 4,
+          "ppDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_phoney_war",
+    "title": "Batı Cephesinde 'Tuhaf Savaş' Dönemi",
+    "subtitle": "Tarihsel Cephe Raporu · Eylül–Ekim 1939",
+    "historicalDateLabel": "26 Eylül 1939",
+    "description": "Maginot ve Siegfried hatları boyunca karşılıklı bekleyiş sürüyor. Taraflar kış ayları boyunca sanayi üretimini ve tahkimatı hızlandırıyor.",
+    "triggerDay": 25,
+    "expiryDay": 70,
+    "uiCategory": "military",
+    "importance": "info",
+    "targetCountryIds": ["FRA", "UK", "GER"],
+    "aiChoiceId": "fortify_maginot_siegfried",
+    "defaultChoiceId": "fortify_maginot_siegfried",
+    "freeModeFlavorOnly": true,
+    "choices": []
+  },
+  {
+    "id": "hist_ww2_turkey_1939_ankara_pact",
+    "title": "1939 Ankara Üçlü İttifak Antlaşması",
+    "subtitle": "Türkiye Tarihsel Diplomasisi · 19 Ekim 1939",
+    "historicalDateLabel": "19 Ekim 1939",
+    "description": "İngiltere ve Fransa, Doğu Akdeniz ve Balkan güvenliği için Ankara’ya karşılıklı yardım antlaşması öneriyor. Ancak Sovyetlerle doğrudan çatışma riskini dışlayan 2 No’lu Protokol çekincesi kritik önem taşıyor.",
+    "triggerDay": 48,
+    "expiryDay": 110,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["TUR"],
+    "aiChoiceId": "sign_ankara_treaty_with_reserve",
+    "defaultChoiceId": "sign_ankara_treaty_with_reserve",
+    "condition": {
+      "allCountriesAlive": ["TUR", "UK", "FRA"]
+    },
+    "choices": [
+      {
+        "id": "sign_ankara_treaty_with_reserve",
+        "label": "Üçlü Paktı İmzala (Sovyet Çekincesi ile Savunma Duruşu)",
+        "summary": "Londra ve Paris ile askerî kredi ve diplomasi bağı kurulur; fiilî savaşa girilmeden caydırıcılık sağlanır.",
+        "effectsLabel": ["DP +16", "SG +14", "Hazine +9.000", "Ordu Hazırlığı +5"],
+        "outcomes": {
+          "dpDelta": 16,
+          "ppDelta": 14,
+          "moneyDelta": 9000,
+          "armyReadinessDelta": 5,
+          "defensivePactWithId": "UK",
+          "buffTag": "tur_balanced_diplomacy"
+        }
+      },
+      {
+        "id": "strict_non_alignment_ankara",
+        "label": "Tam Tarafsızlıkta Kal ve İç Savunmaya Odaklan",
+        "summary": "Hiçbir büyük güç paktına imza atılmaz; içeride istikrar ve ekonomik disiplin korunur.",
+        "effectsLabel": ["İstikrar +7", "Savaş Yorgunluğu -4", "DP -6"],
+        "outcomes": {
+          "stabilityDelta": 7,
+          "warWearinessDelta": -4,
+          "dpDelta": -6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_winter_war",
+    "title": "Kış Savaşı: Karelya Cephesi Krizinin Patlaması",
+    "subtitle": "Tarihsel Savaş · 30 Kasım 1939",
+    "historicalDateLabel": "30 Kasım 1939",
+    "description": "Leningrad güvenliği gerekçesiyle sunulan sınır düzenlemesi taleplerinin reddedilmesi üzerine Sovyet birlikleri Finlandiya sınırına taarruza hazırlanıyor.",
+    "adaptiveTitle": "Kuzey Sınırlarında Kış Gerilimi",
+    "adaptiveDescription": "Baltık ve Karelya hattında stratejik derinlik arayışları askerî bir krize dönüştü.",
+    "triggerDay": 90,
+    "expiryDay": 150,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["RUS", "FIN"],
+    "aiChoiceId": "launch_winter_offensive",
+    "defaultChoiceId": "karelian_border_fortification",
+    "condition": {
+      "allCountriesAlive": ["RUS", "FIN"],
+      "requireNotAtWar": ["RUS", "FIN"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "RUS",
+      "declareWarWithId": "FIN"
+    },
+    "choices": [
+      {
+        "id": "launch_winter_offensive",
+        "label": "Kuzey Cephesi Harekâtını Başlat",
+        "summary": "Karelya hattı üzerinden baskı kurulur.",
+        "effectsLabel": ["Finlandiya ile Savaş", "Ordu Morali +4", "Savaş Yorgunluğu +5"],
+        "outcomes": {
+          "declareWarWithId": "FIN",
+          "armyMoraleDelta": 4,
+          "warWearinessDelta": 5
+        }
+      },
+      {
+        "id": "karelian_border_fortification",
+        "label": "Kış Savunma Hattını Tahkim Et ve Diplomaside Kal",
+        "summary": "Sıcak çatışma yerine kuzey kaleleri güçlendirilir.",
+        "effectsLabel": ["İstikrar +5", "SG +10", "DP +6"],
+        "outcomes": {
+          "stabilityDelta": 5,
+          "ppDelta": 10,
+          "dpDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_weserubung",
+    "title": "Weserübung Harekâtı: İskandinavya Seferi",
+    "subtitle": "Tarihsel Harekât · 9 Nisan 1940",
+    "historicalDateLabel": "9 Nisan 1940",
+    "description": "Demir cevheri konvoylarını ve Kuzey Denizi çıkışlarını güvenceye almak için Danimarka ve Norveç kıyılarına çıkarma planı masada.",
+    "adaptiveTitle": "Kuzey Deniz Yolları için Askerî Hamle",
+    "adaptiveDescription": "İskandinav limanları ve cevher hatları üzerindeki rekabet sertleşiyor.",
+    "triggerDay": 221,
+    "expiryDay": 265,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["GER", "DEN", "NOR"],
+    "aiChoiceId": "execute_weserubung",
+    "defaultChoiceId": "guard_northern_straits",
+    "condition": {
+      "allCountriesAlive": ["GER", "NOR"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "GER",
+      "declareWarWithId": "NOR"
+    },
+    "choices": [
+      {
+        "id": "execute_weserubung",
+        "label": "Kuzey Kıyılarına Harekât Düzenle",
+        "summary": "Norveç ve kuzey geçitleri hedef alınır.",
+        "effectsLabel": ["Norveç ile Savaş", "Ordu Hazırlığı +6", "Hazine -4.000"],
+        "outcomes": {
+          "declareWarWithId": "NOR",
+          "armyReadinessDelta": 6,
+          "moneyDelta": -4000
+        }
+      },
+      {
+        "id": "guard_northern_straits",
+        "label": "Baltık ve Kuzey Denizi Savunmasını Güçlendir",
+        "summary": "Yeni cephe açmadan kıyı savunması pekiştirilir.",
+        "effectsLabel": ["Ordu Morali +5", "İstikrar +4", "DP +6"],
+        "outcomes": {
+          "armyMoraleDelta": 5,
+          "stabilityDelta": 4,
+          "dpDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_fall_gelb",
+    "title": "Fall Gelb: Ardenler ve Batı Cephesi Taarruzu",
+    "subtitle": "Tarihsel Büyük Taarruz · 10 Mayıs 1940",
+    "historicalDateLabel": "10 Mayıs 1940",
+    "description": "Zırhlı birliklerin Ardenler ormanından yapacağı yarma harekâtıyla Benelüks üzerinden Batı Cephesini kuşatma planı hazır.",
+    "adaptiveTitle": "Batı Cephesinde Büyük Hareketlilik",
+    "adaptiveDescription": "Kıta batısındaki siper bekleyişi zırhlı manevra savaşına dönüşüyor.",
+    "triggerDay": 252,
+    "expiryDay": 290,
+    "uiCategory": "military",
+    "importance": "critical",
+    "targetCountryIds": ["GER", "FRA", "UK", "BEL", "NED"],
+    "aiChoiceId": "launch_ardenne_breakthrough",
+    "defaultChoiceId": "hold_western_defenses",
+    "condition": {
+      "allCountriesAlive": ["GER", "FRA"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "GER",
+      "declareWarWithId": "BEL"
+    },
+    "choices": [
+      {
+        "id": "launch_ardenne_breakthrough",
+        "label": "Ardenler Manevra Doktrini ve Genel Taarruz",
+        "summary": "Batı hattında yüksek tempo taarruz emri verilir.",
+        "effectsLabel": ["Ordu Hazırlığı +8", "Ordu Morali +6", "Belçika Cephesi Açılır"],
+        "outcomes": {
+          "armyReadinessDelta": 8,
+          "armyMoraleDelta": 6,
+          "declareWarWithId": "BEL"
+        }
+      },
+      {
+        "id": "hold_western_defenses",
+        "label": "Tahkimat ve İkmal Derinliğini Koru",
+        "summary": "Yıpratıcı açık taarruz yerine savunma hattı sağlamlaştırılır.",
+        "effectsLabel": ["İstikrar +5", "Savaş Yorgunluğu -4", "SG +8"],
+        "outcomes": {
+          "stabilityDelta": 5,
+          "warWearinessDelta": -4,
+          "ppDelta": 8
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_dunkirk_evacuation",
+    "title": "Dinamo Harekâtı: Dunkirk Tahliyesi",
+    "subtitle": "Tarihsel Deniz Kurtarma · 28 Mayıs 1940",
+    "historicalDateLabel": "28 Mayıs 1940",
+    "description": "Manş kıyısında kuşatılan Müttefik kolordularının sivil ve askerî gemilerden oluşan filoyla adaya tahliyesi için kritik karar anı.",
+    "triggerDay": 270,
+    "expiryDay": 310,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["UK", "FRA"],
+    "aiChoiceId": "dynamo_fleet_rescue",
+    "defaultChoiceId": "dynamo_fleet_rescue",
+    "condition": {
+      "allCountriesAlive": ["UK", "FRA"]
+    },
+    "choices": [
+      {
+        "id": "dynamo_fleet_rescue",
+        "label": "Tüm Sivil ve Askerî Teknelerle Tahliyeyi Başlat",
+        "summary": "Ağır teçhizat kaybına karşın çekirdek ordunun insan gücü ve morali kurtarılır.",
+        "effectsLabel": ["İnsangücü +14.000", "Ordu Morali +10", "Hazine -5.000"],
+        "outcomes": {
+          "manpowerDelta": 14000,
+          "armyMoraleDelta": 10,
+          "moneyDelta": -5000
+        }
+      },
+      {
+        "id": "rearguard_stand",
+        "label": "Kıyı Başını Sonuna Kadar Savun",
+        "summary": "Kıyıdaki birlikler tahliye olmadan direnişi sürdürür.",
+        "effectsLabel": ["SG +12", "Ordu Hazırlığı +6", "Savaş Yorgunluğu +6"],
+        "outcomes": {
+          "ppDelta": 12,
+          "armyReadinessDelta": 6,
+          "warWearinessDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_french_armistice",
+    "title": "Compiègne Mütarekesi ve Direniş Seçimi",
+    "subtitle": "Tarihsel Siyasi Dönemeç · 22 Haziran 1940",
+    "historicalDateLabel": "22 Haziran 1940",
+    "description": "Kıta cephesindeki ağır baskı karşısında Paris hükûmeti ateşkes imzalayıp Vichy düzenine mi geçecek, yoksa denizaşırı topraklardan savaşı sürdürecek mi?",
+    "adaptiveTitle": "Batı Cephesinde Ateşkes mi, Sürgün Direnişi mi?",
+    "adaptiveDescription": "Fransa yönetimi yüksek kayıplar karşısında stratejik istikametini belirliyor.",
+    "triggerDay": 295,
+    "expiryDay": 340,
+    "uiCategory": "politics",
+    "importance": "important",
+    "targetCountryIds": ["FRA", "UK"],
+    "aiChoiceId": "free_france_resistance",
+    "defaultChoiceId": "free_france_resistance",
+    "condition": {
+      "allCountriesAlive": ["FRA", "GER"],
+      "requireAtWar": ["GER", "FRA"]
+    },
+    "choices": [
+      {
+        "id": "free_france_resistance",
+        "label": "Teslim Olmayı Reddet: Direnişi Sürdür",
+        "summary": "Devlet egemenliği ve müttefik dayanışması korunur; mücadele devam eder.",
+        "effectsLabel": ["Ordu Morali +10", "SG +14", "İstikrar -4"],
+        "outcomes": {
+          "armyMoraleDelta": 10,
+          "ppDelta": 14,
+          "stabilityDelta": -4
+        }
+      },
+      {
+        "id": "compiegne_ceasefire",
+        "label": "Compiègne Mütarekesi ile Ateşkes İmzala",
+        "summary": "Almanya ile fiilî savaş durdurulur; ülke içinde yoğun siyasi bölünme yaşanır.",
+        "effectsLabel": ["Almanya ile Ateşkes", "Savaş Yorgunluğu -12", "İstikrar -10"],
+        "outcomes": {
+          "peaceWithId": "GER",
+          "warWearinessDelta": -12,
+          "stabilityDelta": -10
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_battle_of_britain",
+    "title": "Britanya Muharebesi: Radar ve Hava Savunma Şebekesi",
+    "subtitle": "Tarihsel Hava Harbi · Temmuz–Eylül 1940",
+    "historicalDateLabel": "12 Temmuz 1940",
+    "description": "Manş göklerinde üstünlük mücadelesi zirveye ulaştı. Chain Home radar ağı ve avcı filoları ada savunmasının kaderini belirliyor.",
+    "triggerDay": 315,
+    "expiryDay": 370,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["UK", "GER"],
+    "aiChoiceId": "dowding_air_defense",
+    "defaultChoiceId": "dowding_air_defense",
+    "condition": {
+      "allCountriesAlive": ["UK", "GER"]
+    },
+    "choices": [
+      {
+        "id": "dowding_air_defense",
+        "label": "Entegre Radar ve Avcı Filo Koordinasyonu",
+        "summary": "Savaş uçakları radar yönlendirmesiyle hava savunmasında üstünlük kurar.",
+        "effectsLabel": ["Ordu Hazırlığı +8", "İstikrar +6", "Hazine -6.000"],
+        "outcomes": {
+          "armyReadinessDelta": 8,
+          "stabilityDelta": 6,
+          "moneyDelta": -6000,
+          "buffTag": "raf_radar_grid"
+        }
+      },
+      {
+        "id": "strategic_night_raids",
+        "label": "Gece Bombardıman Misillemesine Yönel",
+        "summary": "Sanayi altyapısını hedef alan karşı akınlar düzenlenir.",
+        "effectsLabel": ["SG +10", "Ordu Morali +6", "Hazine -5.000"],
+        "outcomes": {
+          "ppDelta": 10,
+          "armyMoraleDelta": 6,
+          "moneyDelta": -5000
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_tripartite_pact",
+    "title": "Üçlü Pakt ve Mihver İttifakının Genişlemesi",
+    "subtitle": "Tarihsel İttifak · 27 Eylül 1940",
+    "historicalDateLabel": "27 Eylül 1940",
+    "description": "Berlin, Roma ve Tokyo diplomatik temsilcileri kıtalararası askerî ve siyasî iş birliği paktını imzalamaya hazırlanıyor.",
+    "triggerDay": 392,
+    "expiryDay": 430,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["GER", "ITA", "JPN", "HUN", "ROM"],
+    "aiChoiceId": "sign_tripartite_axis",
+    "defaultChoiceId": "preserve_bilateral_ties",
+    "condition": {
+      "allCountriesAlive": ["GER", "ITA"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "GER",
+      "formAllianceWithId": "ITA"
+    },
+    "choices": [
+      {
+        "id": "sign_tripartite_axis",
+        "label": "Üçlü Pakt İttifakını Onayla",
+        "summary": "Mihver devletleri arasındaki askerî ve iktisadi koordinasyon derinleşir.",
+        "effectsLabel": ["Mihver İttifakı Güçlenir", "DP +12", "Ordu Hazırlığı +5"],
+        "outcomes": {
+          "formAllianceWithId": "GER",
+          "dpDelta": 12,
+          "armyReadinessDelta": 5
+        }
+      },
+      {
+        "id": "preserve_bilateral_ties",
+        "label": "Bağımsız Hareket Serbestisini Koru",
+        "summary": "Yeni blok yükümlülüklerinden uzak durulur.",
+        "effectsLabel": ["SG +10", "İstikrar +4"],
+        "outcomes": {
+          "ppDelta": 10,
+          "stabilityDelta": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_italian_balkan_front",
+    "title": "İtalya’nın Yunanistan Seferi ve Balkan Cephesi",
+    "subtitle": "Tarihsel Cephe · 28 Ekim 1940",
+    "historicalDateLabel": "28 Ekim 1940",
+    "description": "Roma yönetimi Arnavutluk sınırından Epir ve Makedonya yönüne askerî ültimatom göndererek Balkan cephesini açmaya hazırlanıyor.",
+    "triggerDay": 423,
+    "expiryDay": 470,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["ITA", "GRE"],
+    "aiChoiceId": "open_epirus_front",
+    "defaultChoiceId": "defend_epirus_passes",
+    "condition": {
+      "allCountriesAlive": ["ITA", "GRE"],
+      "requireNotAtWar": ["ITA", "GRE"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "ITA",
+      "declareWarWithId": "GRE"
+    },
+    "choices": [
+      {
+        "id": "open_epirus_front",
+        "label": "Balkan Cephesinde Harekâtı Başlat",
+        "summary": "Dağlık Balkan geçitlerinde zorlu bir cephe açılır.",
+        "effectsLabel": ["Yunanistan ile Savaş", "SG +8", "Savaş Yorgunluğu +4"],
+        "outcomes": {
+          "declareWarWithId": "GRE",
+          "ppDelta": 8,
+          "warWearinessDelta": 4
+        }
+      },
+      {
+        "id": "defend_epirus_passes",
+        "label": "Dağ Geçitlerini Savun ve Seferberliği Güçlendir",
+        "summary": "Savunma hatları tahkim edilir.",
+        "effectsLabel": ["Ordu Morali +9", "İstikrar +6", "SG +10"],
+        "outcomes": {
+          "armyMoraleDelta": 9,
+          "stabilityDelta": 6,
+          "ppDelta": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_turkey_1940_straits_pressure",
+    "title": "Sovyet Boğazlar Diplomatik Baskısı ve Montrö Duruşu",
+    "subtitle": "Türkiye Tarihsel Diplomasisi · Kasım 1940",
+    "historicalDateLabel": "14 Kasım 1940",
+    "description": "Berlin–Moskova görüşmelerinin gölgesinde Türk Boğazları statüsü üzerine diplomatik baskı artıyor. Ankara hem Montrö egemenliğini hem de Balkanlar’daki tampon dengesini korumak zorunda.",
+    "triggerDay": 440,
+    "expiryDay": 520,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["TUR"],
+    "aiChoiceId": "defend_montreux_sovereignty",
+    "defaultChoiceId": "defend_montreux_sovereignty",
+    "condition": {
+      "allCountriesAlive": ["TUR"]
+    },
+    "choices": [
+      {
+        "id": "defend_montreux_sovereignty",
+        "label": "Montrö Egemenliğinden Taviz Verme, Trakya’yı Tahkim Et",
+        "summary": "Boğazlar üzerindeki mutlak Türk denetimi vurgulanır ve Trakya ordusu teyakkuza geçirilir.",
+        "effectsLabel": ["SG +16", "İstikrar +7", "Ordu Hazırlığı +7", "Hazine -4.500"],
+        "outcomes": {
+          "ppDelta": 16,
+          "stabilityDelta": 7,
+          "armyReadinessDelta": 7,
+          "moneyDelta": -4500
+        }
+      },
+      {
+        "id": "seek_balkan_mediation",
+        "label": "Balkan Başkentleriyle Geniş Diplomasi Trafiği Kur",
+        "summary": "Bölgesel tansiyonu düşürmeye yönelik yoğun diplomatik temas yürütülür.",
+        "effectsLabel": ["DP +15", "Mutluluk +4", "Savaş Yorgunluğu -3"],
+        "outcomes": {
+          "dpDelta": 15,
+          "happinessDelta": 4,
+          "warWearinessDelta": -3
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_balkan_campaign_1941",
+    "title": "Marita Harekâtı: Yugoslavya ve Yunanistan Seferi",
+    "subtitle": "Tarihsel Harekât · 6 Nisan 1941",
+    "historicalDateLabel": "6 Nisan 1941",
+    "description": "Balkan kanadını güvence altına almak isteyen Mihver karargâhı güney yönlü koordineli harekât emrini değerlendiriyor.",
+    "triggerDay": 583,
+    "expiryDay": 640,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["GER", "SER", "GRE"],
+    "aiChoiceId": "secure_balkan_flank",
+    "defaultChoiceId": "balkan_diplomatic_containment",
+    "condition": {
+      "allCountriesAlive": ["GER", "GRE"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "GER",
+      "declareWarWithId": "GRE"
+    },
+    "choices": [
+      {
+        "id": "secure_balkan_flank",
+        "label": "Güney Kanadı Askerî Harekâtla Emniyete Al",
+        "summary": "Balkan cephesi hızla açılır.",
+        "effectsLabel": ["Yunanistan Cephesi", "Ordu Hazırlığı +5", "Savaş Yorgunluğu +4"],
+        "outcomes": {
+          "declareWarWithId": "GRE",
+          "armyReadinessDelta": 5,
+          "warWearinessDelta": 4
+        }
+      },
+      {
+        "id": "balkan_diplomatic_containment",
+        "label": "Bölgesel Tarafsızlık Anlaşmalarıyla Yetin",
+        "summary": "Doğu hazırlıkları öncesi askerî yıpranmadan kaçınılır.",
+        "effectsLabel": ["İstikrar +4", "DP +10", "Savaş Yorgunluğu -4"],
+        "outcomes": {
+          "stabilityDelta": 4,
+          "dpDelta": 10,
+          "warWearinessDelta": -4
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_turkey_1941_non_aggression",
+    "title": "1941 Türk-Alman Dostluk ve Krom Diplomasisi",
+    "subtitle": "Türkiye Tarihsel Diplomasisi · 18 Haziran 1941",
+    "historicalDateLabel": "18 Haziran 1941",
+    "description": "Alman birliklerinin Bulgaristan ve Trakya sınırına dayanmasıyla Ankara kritik bir denge sınavıyla karşı karşıya. Saldırmazlık metni savaşı ülke sınırlarından uzak tutabilir fakat Batılı Müttefiklerin baskısı da artacaktır.",
+    "triggerDay": 656,
+    "expiryDay": 710,
+    "uiCategory": "diplomacy",
+    "importance": "critical",
+    "targetCountryIds": ["TUR"],
+    "aiChoiceId": "sign_1941_non_aggression_chrome",
+    "defaultChoiceId": "sign_1941_non_aggression_chrome",
+    "condition": {
+      "allCountriesAlive": ["TUR", "GER"],
+      "requireNotAtWar": ["TUR", "GER"]
+    },
+    "choices": [
+      {
+        "id": "sign_1941_non_aggression_chrome",
+        "label": "Saldırmazlık Antlaşması İmzala (Mevcut Taahhütler Saklı)",
+        "summary": "Trakya sınırında işgal riski bertaraf edilir; İngiltere ittifakı saklı tutulup ticari gelir sağlanır.",
+        "effectsLabel": ["Almanya ile Saldırmazlık", "Hazine +12.000", "İstikrar +8", "SG +14"],
+        "outcomes": {
+          "nonAggressionWithId": "GER",
+          "moneyDelta": 12000,
+          "stabilityDelta": 8,
+          "ppDelta": 14
+        }
+      },
+      {
+        "id": "reject_pact_mobilize_thrace",
+        "label": "Teklifi Reddet ve Genel Seferberlik Başlat",
+        "summary": "Batılı Müttefiklerden tam destek alınır fakat sınır gerilimi tırmanır.",
+        "effectsLabel": ["DP +16", "Ordu Hazırlığı +10", "İnsangücü +12.000", "Savaş Yorgunluğu +6"],
+        "outcomes": {
+          "dpDelta": 16,
+          "armyReadinessDelta": 10,
+          "manpowerDelta": 12000,
+          "warWearinessDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_barbarossa",
+    "title": "Barbarossa Harekâtı: Doğu Cephesi Açılıyor",
+    "subtitle": "Tarihsel Kırılma · 22 Haziran 1941",
+    "historicalDateLabel": "22 Haziran 1941",
+    "description": "Baltık’tan Karadeniz’e uzanan dev cephe boyunca milyonlarca asker konuşlandı. Avrupa savaşının kaderini değiştirecek Doğu Seferi emri verilmek üzere.",
+    "adaptiveTitle": "Doğu Cephesinde Büyük Karşılaşma",
+    "adaptiveDescription": "Kıta hakimiyeti mücadelesinde iki büyük güç arasındaki gerilim topyekûn doğu çarpışmasına dönüşüyor.",
+    "triggerDay": 660,
+    "expiryDay": 730,
+    "uiCategory": "military",
+    "importance": "critical",
+    "targetCountryIds": ["GER", "RUS"],
+    "aiChoiceId": "launch_barbarossa_east",
+    "defaultChoiceId": "launch_barbarossa_east",
+    "condition": {
+      "allCountriesAlive": ["GER", "RUS"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "GER",
+      "declareWarWithId": "RUS"
+    },
+    "choices": [
+      {
+        "id": "launch_barbarossa_east",
+        "label": "Doğu Cephesi Taarruzu ve Topyekûn Seferberlik",
+        "summary": "Alman-Sovyet savaşı başlar veya halihazırda sürüyorsa cephe temposu yükseltilir.",
+        "effectsLabel": ["Doğu Cephesi Savaşı", "Ordu Morali +8", "İnsangücü +16.000"],
+        "outcomes": {
+          "declareWarWithId": "RUS",
+          "armyMoraleDelta": 8,
+          "manpowerDelta": 16000
+        }
+      },
+      {
+        "id": "consolidate_continental_frontier",
+        "label": "Doğu Sınırında Savunma ve Lojistik Tahkimatı",
+        "summary": "Yeni bir doğu savaşı açmadan mevcut cephelerin ikmal ve sanayi kapasitesi büyütülür.",
+        "effectsLabel": ["İstikrar +6", "Hazine +8.000", "Savaş Yorgunluğu -5"],
+        "outcomes": {
+          "stabilityDelta": 6,
+          "moneyDelta": 8000,
+          "warWearinessDelta": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_battle_of_moscow",
+    "title": "Moskova Muharebesi ve Büyük Kış Direnişi",
+    "subtitle": "Tarihsel Muharebe · 30 Eylül 1941",
+    "historicalDateLabel": "30 Eylül 1941",
+    "description": "Şiddetli sonbahar çamuru ve yaklaşan don mevsimiyle birlikte Doğu Cephesinin kalbinde başkent önlerinde belirleyici savunma hattı kuruluyor.",
+    "triggerDay": 760,
+    "expiryDay": 820,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["RUS", "GER"],
+    "aiChoiceId": "siberian_reserves_moscow",
+    "defaultChoiceId": "siberian_reserves_moscow",
+    "condition": {
+      "allCountriesAlive": ["RUS"]
+    },
+    "choices": [
+      {
+        "id": "siberian_reserves_moscow",
+        "label": "İhtiyat Tümenlerini Cepheye Sür ve Sanayiyi Koru",
+        "summary": "Kış şartlarında savunma ve karşı darbe hazırlığı güçlendirilir.",
+        "effectsLabel": ["İnsangücü +18.000", "Ordu Morali +10", "Ordu Hazırlığı +7"],
+        "outcomes": {
+          "manpowerDelta": 18000,
+          "armyMoraleDelta": 10,
+          "armyReadinessDelta": 7
+        }
+      },
+      {
+        "id": "stabilize_winter_logistics",
+        "label": "Kış İkmal Hatlarını ve Demiryollarını Önceliklendir",
+        "summary": "Cephe gerisi lojistik kayıpları sınırlandırılır.",
+        "effectsLabel": ["İstikrar +5", "Enflasyon -%1.0", "Savaş Yorgunluğu -4"],
+        "outcomes": {
+          "stabilityDelta": 5,
+          "inflationDelta": -1.0,
+          "warWearinessDelta": -4
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_pearl_harbor",
+    "title": "Pearl Harbor ve Küresel Savaşın Genişlemesi",
+    "subtitle": "Tarihsel Küresel Kırılma · 7 Aralık 1941",
+    "historicalDateLabel": "7 Aralık 1941",
+    "description": "Pasifik üslerine yapılan ani baskının ardından Birleşik Devletler küresel koalisyonla birlikte savaşa giriyor; Atlantik’ten Pasifik’e tüm cepheler birleşti.",
+    "triggerDay": 828,
+    "expiryDay": 880,
+    "uiCategory": "diplomacy",
+    "importance": "critical",
+    "targetCountryIds": ["USA", "JPN", "UK"],
+    "aiChoiceId": "arsenal_of_democracy",
+    "defaultChoiceId": "arsenal_of_democracy",
+    "condition": {
+      "allCountriesAlive": ["UK"]
+    },
+    "autoWorldEffects": {
+      "actorCountryId": "USA",
+      "formAllianceWithId": "UK",
+      "declareWarWithId": "JPN"
+    },
+    "choices": [
+      {
+        "id": "arsenal_of_democracy",
+        "label": "Demokrasinin Cephaneliği: Küresel Seferberlik ve Lend-Lease",
+        "summary": "Müttefik hatlarına muazzam sanayi ve askerî destek akışı başlar.",
+        "effectsLabel": ["Müttefik İttifakı", "İnsangücü +20.000", "Hazine +15.000"],
+        "outcomes": {
+          "formAllianceWithId": "UK",
+          "manpowerDelta": 20000,
+          "moneyDelta": 15000,
+          "armyReadinessDelta": 8
+        }
+      },
+      {
+        "id": "hemisphere_defense_focus",
+        "label": "Kıta Savunması ve Deniz Konvoy Kalkanı",
+        "summary": "Ana deniz yollarının korunmasına öncelik verilir.",
+        "effectsLabel": ["Ordu Hazırlığı +6", "İstikrar +6", "DP +10"],
+        "outcomes": {
+          "armyReadinessDelta": 6,
+          "stabilityDelta": 6,
+          "dpDelta": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_wannsee_record",
+    "title": "Tarihsel Belge: 1942 Wannsee Konferansı Kayıtları",
+    "subtitle": "Tarihsel Farkındalık Notu · 20 Ocak 1942",
+    "historicalDateLabel": "20 Ocak 1942",
+    "description": "20 Ocak 1942’de Berlin yakınlarındaki Wannsee’de sivil bürokrasi ve güvenlik yetkililerinin katılımıyla milyonlarca insanın sistematik biçimde sürgün ve imha edilmesine yönelik idari kararlar kayda geçirildi. Bu not, insanlık tarihinin en ağır trajedilerinden birinin tarihsel kaydı olarak paylaşılmaktadır.",
+    "triggerDay": 872,
+    "expiryDay": 920,
+    "uiCategory": "politics",
+    "importance": "info",
+    "isSensitiveRecord": true,
+    "zeroGameplayImpact": true,
+    "targetCountryIds": [],
+    "freeModeFlavorOnly": true,
+    "choices": []
+  },
+  {
+    "id": "hist_ww2_stalingrad",
+    "title": "Stalingrad Muharebesi: Volga Hattında Kader Çarpışması",
+    "subtitle": "Tarihsel Dönüm Noktası · 23 Ağustos 1942",
+    "historicalDateLabel": "23 Ağustos 1942",
+    "description": "Kafkasya petrol sahaları ve Volga ikmal yolu için girişilen büyük mücadele şehir içi sokak harbine ve kıskaç harekâtına dönüştü.",
+    "triggerDay": 1087,
+    "expiryDay": 1160,
+    "uiCategory": "military",
+    "importance": "critical",
+    "targetCountryIds": ["RUS", "GER"],
+    "aiChoiceId": "uranus_encirclement",
+    "defaultChoiceId": "uranus_encirclement",
+    "condition": {
+      "allCountriesAlive": ["RUS", "GER"]
+    },
+    "choices": [
+      {
+        "id": "uranus_encirclement",
+        "label": "Volga’nın Gerisine Adım Yok: Kuşatma Doktrini",
+        "summary": "Büyük kıskaç harekâtı için tüm ihtiyat ve topçu gücü yoğunlaştırılır.",
+        "effectsLabel": ["Ordu Morali +11", "Ordu Hazırlığı +8", "İnsangücü +14.000"],
+        "outcomes": {
+          "armyMoraleDelta": 11,
+          "armyReadinessDelta": 8,
+          "manpowerDelta": 14000
+        }
+      },
+      {
+        "id": "orderly_steppe_withdrawal",
+        "label": "Bozkır Hattında Kontrollü Savunma Düzeni",
+        "summary": "Kuşatma riskini azaltmak adına lojistik derinlik korunur.",
+        "effectsLabel": ["Savaş Yorgunluğu -6", "İstikrar +4"],
+        "outcomes": {
+          "warWearinessDelta": -6,
+          "stabilityDelta": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_el_alamein",
+    "title": "El Alamein Çarpışması: Süveyş Kapısında Zafer Arayışı",
+    "subtitle": "Tarihsel Çöl Muharebesi · 23 Ekim 1942",
+    "historicalDateLabel": "23 Ekim 1942",
+    "description": "Mısır çölünde Süveyş Kanalı’na uzanan son savunma hattında İngiliz ve Mihver zırhlı kuvvetleri belirleyici topçu ve mayın harbine girişti.",
+    "triggerDay": 1148,
+    "expiryDay": 1200,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["UK", "ITA", "GER"],
+    "aiChoiceId": "alamein_barrage",
+    "defaultChoiceId": "alamein_barrage",
+    "condition": {
+      "allCountriesAlive": ["UK", "ITA"]
+    },
+    "choices": [
+      {
+        "id": "alamein_barrage",
+        "label": "Ağır Topçu Hazırlığı ve Çöl Yarma Taarruzu",
+        "summary": "Çöl cephesinde yakıt ve ateş gücü üstünlüğüyle inisiyatif ele alınır.",
+        "effectsLabel": ["Ordu Hazırlığı +8", "Ordu Morali +8", "Hazine -5.000"],
+        "outcomes": {
+          "armyReadinessDelta": 8,
+          "armyMoraleDelta": 8,
+          "moneyDelta": -5000
+        }
+      },
+      {
+        "id": "conserve_desert_fuel",
+        "label": "Yakıt ve İkmal Konvoylarını Koru",
+        "summary": "Çöl lojistiği üzerindeki yük azaltılır.",
+        "effectsLabel": ["Hazine +5.000", "İstikrar +4"],
+        "outcomes": {
+          "moneyDelta": 5000,
+          "stabilityDelta": 4
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_operation_torch",
+    "title": "Torch Harekâtı: Kuzey Afrika Amfibi Çıkarması",
+    "subtitle": "Tarihsel Çıkarma · 8 Kasım 1942",
+    "historicalDateLabel": "8 Kasım 1942",
+    "description": "Müttefik donanma ve çıkarma birlikleri Fas ile Cezayir kıyılarına yönelerek Akdeniz’de ikinci cepheyi açmaya hazırlanıyor.",
+    "triggerDay": 1164,
+    "expiryDay": 1230,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["UK", "USA", "FRA"],
+    "aiChoiceId": "mediterranean_amphibious_drive",
+    "defaultChoiceId": "mediterranean_amphibious_drive",
+    "freeModeFlavorOnly": true,
+    "choices": [
+      {
+        "id": "mediterranean_amphibious_drive",
+        "label": "Akdeniz Deniz Yollarını Aç ve Çıkarma Desteği Ver",
+        "summary": "Kuzey Afrika ve Güney Avrupa hattında baskı kurulur.",
+        "effectsLabel": ["Ordu Hazırlığı +7", "DP +10", "Hazine -4.000"],
+        "outcomes": {
+          "armyReadinessDelta": 7,
+          "dpDelta": 10,
+          "moneyDelta": -4000
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_turkey_1943_adana_conference",
+    "title": "Adana Görüşmesi: Churchill–İnönü Zirvesi",
+    "subtitle": "Türkiye Tarihsel Diplomasisi · 30 Ocak 1943",
+    "historicalDateLabel": "30 Ocak 1943",
+    "description": "Stalingrad ve Kuzey Afrika’daki dönüşümün ardından Winston Churchill, İsmet İnönü ile Adana’da bir araya gelerek Türkiye’nin savaş hazırlıklarını ve Müttefik teçhizat yardımını müzakere ediyor.",
+    "triggerDay": 1247,
+    "expiryDay": 1320,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["TUR", "UK"],
+    "aiChoiceId": "adana_equipment_modernization",
+    "defaultChoiceId": "adana_equipment_modernization",
+    "condition": {
+      "allCountriesAlive": ["TUR", "UK"]
+    },
+    "choices": [
+      {
+        "id": "adana_equipment_modernization",
+        "label": "Askerî Malzeme Listesi Sun, Fiilî Savaştan Uzak Kal",
+        "summary": "Müttefiklerden modern teçhizat ve mali yardım alınırken ordu savunma gücünü büyütür.",
+        "effectsLabel": ["Hazine +14.000", "Ordu Hazırlığı +9", "DP +14", "SG +10"],
+        "outcomes": {
+          "moneyDelta": 14000,
+          "armyReadinessDelta": 9,
+          "dpDelta": 14,
+          "ppDelta": 10
+        }
+      },
+      {
+        "id": "commit_early_allied_entry",
+        "label": "Müttefik Safında Erken Cephe Açmaya Hazırlan",
+        "summary": "Yüksek siyasi ve askerî riskle Batılı güçlerle tam hizalanma seçilir.",
+        "effectsLabel": ["İngiltere ile İttifak", "İnsangücü +14.000", "Savaş Yorgunluğu +6"],
+        "outcomes": {
+          "formAllianceWithId": "UK",
+          "manpowerDelta": 14000,
+          "warWearinessDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_warsaw_ghetto_uprising_record",
+    "title": "Tarihsel Belge: 1943 Varşova Gettosu Ayaklanması",
+    "subtitle": "Tarihsel Farkındalık Notu · 19 Nisan 1943",
+    "historicalDateLabel": "19 Nisan 1943",
+    "description": "19 Nisan 1943’te Varşova Gettosu’ndaki sivil direnişçiler, zorunlu tehcir ve yıkıma karşı eşitsiz şartlarda haftalar süren tarihî bir onur direnişi sergiledi. Bu kayıt, sivil halkın yaşadığı acıların unutulmaması amacıyla salt tarihsel bilgi olarak sunulmaktadır.",
+    "triggerDay": 1326,
+    "expiryDay": 1370,
+    "uiCategory": "politics",
+    "importance": "info",
+    "isSensitiveRecord": true,
+    "zeroGameplayImpact": true,
+    "targetCountryIds": [],
+    "freeModeFlavorOnly": true,
+    "choices": []
+  },
+  {
+    "id": "hist_ww2_kursk",
+    "title": "Kursk Çıkıntısı: Tarihin En Büyük Zırhlı Muharebesi",
+    "subtitle": "Tarihsel Muharebe · 5 Temmuz 1943",
+    "historicalDateLabel": "5 Temmuz 1943",
+    "description": "Binlerce tank, tanksavar mevzisi ve hava filosu Kursk bozkırında stratejik inisiyatifi kesinleştirmek üzere çarpışıyor.",
+    "triggerDay": 1403,
+    "expiryDay": 1450,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["GER", "RUS"],
+    "aiChoiceId": "defense_in_depth_kursk",
+    "defaultChoiceId": "defense_in_depth_kursk",
+    "condition": {
+      "allCountriesAlive": ["GER", "RUS"]
+    },
+    "choices": [
+      {
+        "id": "defense_in_depth_kursk",
+        "label": "Derinlikte Tanksavar Savunması ve Karşı Zırhlı Darbe",
+        "summary": "Zırhlı birlikler ve topçu desteğiyle cephe üstünlüğü zorlanır.",
+        "effectsLabel": ["Ordu Hazırlığı +8", "Ordu Morali +8", "Hazine -6.000"],
+        "outcomes": {
+          "armyReadinessDelta": 8,
+          "armyMoraleDelta": 8,
+          "moneyDelta": -6000
+        }
+      },
+      {
+        "id": "preserve_armored_reserves",
+        "label": "Zırhlı İhtiyatları Koru, Yıpratmadan Kaçın",
+        "summary": "Ağır tank kayıplarını önlemek için ihtiyatlı manevra benimsenir.",
+        "effectsLabel": ["İstikrar +4", "Savaş Yorgunluğu -5"],
+        "outcomes": {
+          "stabilityDelta": 4,
+          "warWearinessDelta": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_sicily_italian_armistice",
+    "title": "Sicilya Çıkarması ve İtalyan Mütarekesi",
+    "subtitle": "Tarihsel Kırılma · Temmuz–Eylül 1943",
+    "historicalDateLabel": "10 Temmuz / 8 Eylül 1943",
+    "description": "Sicilya ve Güney İtalya’ya yönelik Müttefik çıkartmaları Roma’da rejim bunalımını tetikledi; Büyük Faşizm Konseyi yeni bir diplomatik çıkış yolu arıyor.",
+    "triggerDay": 1408,
+    "expiryDay": 1490,
+    "uiCategory": "politics",
+    "importance": "critical",
+    "targetCountryIds": ["ITA", "UK", "USA"],
+    "aiChoiceId": "cassibile_armistice",
+    "defaultChoiceId": "cassibile_armistice",
+    "condition": {
+      "allCountriesAlive": ["ITA"]
+    },
+    "choices": [
+      {
+        "id": "cassibile_armistice",
+        "label": "Mütareke ve Demokratik Geçiş İlan Et",
+        "summary": "İtalya’da rejim değişir ve savaş yıpranması hafifler.",
+        "effectsLabel": ["İdeoloji → Demokrasi", "Savaş Yorgunluğu -14", "Müttefiklerle Ateşkes"],
+        "outcomes": {
+          "ideologyShift": "democracy",
+          "warWearinessDelta": -14,
+          "peaceWithId": "UK",
+          "stabilityDelta": -4
+        }
+      },
+      {
+        "id": "continue_peninsula_defense",
+        "label": "Yarımada Dağ Hatlarında Direnişi Sürdür",
+        "summary": "Mevcut pakt korunarak güney yarımada savunulur.",
+        "effectsLabel": ["Ordu Morali +7", "SG +10", "Savaş Yorgunluğu +6"],
+        "outcomes": {
+          "armyMoraleDelta": 7,
+          "ppDelta": 10,
+          "warWearinessDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_turkey_1943_cairo_conference",
+    "title": "Kahire Konferansı: İkinci Cephe Baskısı ve Diplomatik Denge",
+    "subtitle": "Türkiye Tarihsel Diplomasisi · 4 Aralık 1943",
+    "historicalDateLabel": "4 Aralık 1943",
+    "description": "Roosevelt ve Churchill, Kahire’de Cumhurbaşkanı İsmet İnönü’den Balkanlar’da aktif hava üssü ve savaşa giriş takvimi talep ediyor. Ankara yetersiz ikmal güvencesine karşı ülkeyi yıkımdan koruma hesabında.",
+    "triggerDay": 1555,
+    "expiryDay": 1660,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["TUR"],
+    "aiChoiceId": "cairo_conditional_delay",
+    "defaultChoiceId": "cairo_conditional_delay",
+    "condition": {
+      "allCountriesAlive": ["TUR"]
+    },
+    "choices": [
+      {
+        "id": "cairo_conditional_delay",
+        "label": "Prensipte Mutabakat Bildir, Tam Donanım Şartıyla Zaman Kazan",
+        "summary": "Türkiye diplomasinin ustalık hamlesiyle ülkeyi ağır hava bombardımanından korur ve hazırlık süresini uzatır.",
+        "effectsLabel": ["SG +18", "İstikrar +8", "Mutluluk +6", "DP +10"],
+        "outcomes": {
+          "ppDelta": 18,
+          "stabilityDelta": 8,
+          "happinessDelta": 6,
+          "dpDelta": 10
+        }
+      },
+      {
+        "id": "open_allied_airfields",
+        "label": "Müttefik Hava Filolarına Anadolu Üslerini Aç",
+        "summary": "Batı blokuyla tam iş birliğine gidilir; hazine ve hazırlık yükselir.",
+        "effectsLabel": ["Hazine +16.000", "Ordu Hazırlığı +8", "DP +14", "İstikrar -5"],
+        "outcomes": {
+          "moneyDelta": 16000,
+          "armyReadinessDelta": 8,
+          "dpDelta": 14,
+          "stabilityDelta": -5
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_operation_overlord",
+    "title": "Overlord Harekâtı: Normandiya Çıkarması (D-Day)",
+    "subtitle": "Tarihsel Büyük Çıkarma · 6 Haziran 1944",
+    "historicalDateLabel": "6 Haziran 1944",
+    "description": "Müttefik donanma ve hava kuvvetleri Atlantik Duvarı’na karşı tarihin en büyük amfibi çıkarmasını Normandiya sahillerinde başlatıyor.",
+    "adaptiveTitle": "Batı Avrupa Kıyılarına Büyük Çıkarma Harekâtı",
+    "adaptiveDescription": "Müttefik güçler kıtadaki kurtuluş harekâtını başlatmak üzere çıkarma filolarını denize indirdi.",
+    "triggerDay": 1740,
+    "expiryDay": 1810,
+    "uiCategory": "military",
+    "importance": "critical",
+    "targetCountryIds": ["UK", "USA", "FRA", "GER"],
+    "aiChoiceId": "execute_normandy_landings",
+    "defaultChoiceId": "execute_normandy_landings",
+    "condition": {
+      "allCountriesAlive": ["UK", "GER"]
+    },
+    "choices": [
+      {
+        "id": "execute_normandy_landings",
+        "label": "Normandiya Çıkarma Emri ve Hava İndirme Taarruzu",
+        "summary": "Batı Avrupa’nın kurtuluş cephesi açılır; Müttefik orduları yüksek moral kazanır.",
+        "effectsLabel": ["Ordu Morali +12", "Ordu Hazırlığı +10", "İnsangücü +18.000"],
+        "outcomes": {
+          "armyMoraleDelta": 12,
+          "armyReadinessDelta": 10,
+          "manpowerDelta": 18000,
+          "declareWarWithId": "GER"
+        }
+      },
+      {
+        "id": "atlantic_wall_counter",
+        "label": "Kıyı Tahkimatında Zırhlı Karşı Taarruz Hazırlığı",
+        "summary": "Savunma hatları sıkılaştırılır.",
+        "effectsLabel": ["Ordu Hazırlığı +7", "İstikrar +5", "SG +10"],
+        "outcomes": {
+          "armyReadinessDelta": 7,
+          "stabilityDelta": 5,
+          "ppDelta": 10
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_operation_bagration",
+    "title": "Bagration Harekâtı: Doğu Cephesi Büyük Taarruzu",
+    "subtitle": "Tarihsel Taarruz · 22 Haziran 1944",
+    "historicalDateLabel": "22 Haziran 1944",
+    "description": "Kızıl Ordu Belarus ve Doğu Avrupa yönünde geniş cepheli koordineli yarma harekâtını başlatarak Berlin yolunu açıyor.",
+    "triggerDay": 1756,
+    "expiryDay": 1830,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["RUS"],
+    "aiChoiceId": "deep_battle_bagration",
+    "defaultChoiceId": "deep_battle_bagration",
+    "condition": {
+      "allCountriesAlive": ["RUS"]
+    },
+    "choices": [
+      {
+        "id": "deep_battle_bagration",
+        "label": "Derin Hareket Doktriniyle Genel Yarma Taarruzu",
+        "summary": "Doğu cephesinde büyük taarruz gücü ve insan kaynağı seferber edilir.",
+        "effectsLabel": ["Ordu Morali +10", "Ordu Hazırlığı +9", "İnsangücü +16.000"],
+        "outcomes": {
+          "armyMoraleDelta": 10,
+          "armyReadinessDelta": 9,
+          "manpowerDelta": 16000
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_liberation_of_paris",
+    "title": "Paris’in Kurtuluşu ve Özgür Fransa’nın Dönüşü",
+    "subtitle": "Tarihsel Zafer · 25 Ağustos 1944",
+    "historicalDateLabel": "25 Ağustos 1944",
+    "description": "Müttefik ve Özgür Fransız birlikleri Paris halkının direnişiyle birlikte başkente girerek ulusal egemenliği yeniden tesis etti.",
+    "triggerDay": 1820,
+    "expiryDay": 1900,
+    "uiCategory": "politics",
+    "importance": "important",
+    "targetCountryIds": ["FRA", "UK", "USA"],
+    "aiChoiceId": "restore_republic_paris",
+    "defaultChoiceId": "restore_republic_paris",
+    "condition": {
+      "allCountriesAlive": ["FRA"]
+    },
+    "choices": [
+      {
+        "id": "restore_republic_paris",
+        "label": "Cumhuriyet Kurumlarını ve Millî Birliği Yeniden Kur",
+        "summary": "Fransa ve Müttefikler yüksek moral ve meşruiyet kazanır.",
+        "effectsLabel": ["İstikrar +10", "Ordu Morali +10", "Savaş Yorgunluğu -8"],
+        "outcomes": {
+          "stabilityDelta": 10,
+          "armyMoraleDelta": 10,
+          "warWearinessDelta": -8
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_ardennes_bulge",
+    "title": "Ardenler Karşı Taarruzu (Bulge Muharebesi)",
+    "subtitle": "Tarihsel Kış Çarpışması · 16 Aralık 1944",
+    "historicalDateLabel": "16 Aralık 1944",
+    "description": "Kış sisi altında son stratejik yakıt ve zırhlı ihtiyatlarla Batı Cephesini yarma girişimi zorlu kış çarpışmasına dönüştü.",
+    "triggerDay": 1933,
+    "expiryDay": 1980,
+    "uiCategory": "military",
+    "importance": "important",
+    "targetCountryIds": ["GER", "USA", "UK", "BEL"],
+    "aiChoiceId": "hold_bastogne_line",
+    "defaultChoiceId": "hold_bastogne_line",
+    "freeModeFlavorOnly": true,
+    "choices": [
+      {
+        "id": "hold_bastogne_line",
+        "label": "Kış İkmalini Sağlamlaştır ve Cephe Hattını Tut",
+        "summary": "Zorlu kışta cephe disiplini korunur.",
+        "effectsLabel": ["Ordu Morali +7", "Ordu Hazırlığı +6", "Hazine -4.000"],
+        "outcomes": {
+          "armyMoraleDelta": 7,
+          "armyReadinessDelta": 6,
+          "moneyDelta": -4000
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_auschwitz_liberation_record",
+    "title": "Tarihsel Belge: 27 Ocak 1945 — Auschwitz-Birkenau’nun Kurtuluşu",
+    "subtitle": "Tarihsel Farkındalık Notu · 27 Ocak 1945",
+    "historicalDateLabel": "27 Ocak 1945",
+    "description": "27 Ocak 1945’te Müttefik kuvvetlerin Auschwitz-Birkenau kompleksine ulaşmasıyla Holokost’un ve Nazi kamplarında yaşanan sistematik insanlık suçlarının tüm boyutları dünya kamuoyunca belgelendi. Bu kayıt, insanlık onuru ve tarihî hafıza adına yalnızca bilgilendirme amacı taşır.",
+    "triggerDay": 1975,
+    "expiryDay": 2030,
+    "uiCategory": "politics",
+    "importance": "info",
+    "isSensitiveRecord": true,
+    "zeroGameplayImpact": true,
+    "targetCountryIds": [],
+    "freeModeFlavorOnly": true,
+    "choices": []
+  },
+  {
+    "id": "hist_ww2_yalta_conference",
+    "title": "Yalta Konferansı: Savaş Sonrası Avrupa Düzeni",
+    "subtitle": "Tarihsel Zirve · 4 Şubat 1945",
+    "historicalDateLabel": "4 Şubat 1945",
+    "description": "Müttefik liderler Kırım’da bir araya gelerek Avrupa’nın yeniden imarını, güvenlik konseyi ilkesini ve Mihver sonrası barış çerçevesini müzakere ediyor.",
+    "triggerDay": 1983,
+    "expiryDay": 2050,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["UK", "USA", "RUS"],
+    "aiChoiceId": "yalta_charter_framework",
+    "defaultChoiceId": "yalta_charter_framework",
+    "choices": [
+      {
+        "id": "yalta_charter_framework",
+        "label": "Savaş Sonrası Uluslararası Güvenlik Şartını Onayla",
+        "summary": "Yeni kurulacak dünya örgütü ve diplomatik etki güçlenir.",
+        "effectsLabel": ["DP +20", "SG +16", "İstikrar +6"],
+        "outcomes": {
+          "dpDelta": 20,
+          "ppDelta": 16,
+          "stabilityDelta": 6
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_turkey_1945_un_declaration",
+    "title": "23 Şubat 1945: Mihver’e Savaş İlanı ve BM Kurucu Üyeliği",
+    "subtitle": "Türkiye Tarihsel Diplomasisi · 23 Şubat 1945",
+    "historicalDateLabel": "23 Şubat 1945",
+    "description": "Yalta kararları gereğince San Francisco Konferansı’na katılacak kurucu ülkelerin 1 Mart 1945’ten önce Mihver’e savaş ilan etmesi gerekiyor. TBMM tarihi dış politika kararını oylamak üzere toplanıyor.",
+    "triggerDay": 2002,
+    "expiryDay": 2070,
+    "uiCategory": "diplomacy",
+    "importance": "critical",
+    "targetCountryIds": ["TUR"],
+    "aiChoiceId": "join_un_founding_allies",
+    "defaultChoiceId": "join_un_founding_allies",
+    "condition": {
+      "allCountriesAlive": ["TUR"]
+    },
+    "choices": [
+      {
+        "id": "join_un_founding_allies",
+        "label": "TBMM Kararıyla Mihver’e Savaş İlan Et ve BM Kurucu Masasına Otur",
+        "summary": "Türkiye savaş sonrası Batı ve BM düzeninin kurucu üyeleri arasında yerini alır.",
+        "effectsLabel": ["DP +28", "SG +20", "İstikrar +8", "İngiltere ile İttifak"],
+        "outcomes": {
+          "dpDelta": 28,
+          "ppDelta": 20,
+          "stabilityDelta": 8,
+          "formAllianceWithId": "UK",
+          "declareWarWithId": "GER"
+        }
+      },
+      {
+        "id": "maintain_pure_neutrality_1945",
+        "label": "Savaş Sonuna Dek Mutlak Tarafsızlığı Sürdür",
+        "summary": "İç barış korunur fakat uluslararası konferans masası dışında kalınır.",
+        "effectsLabel": ["Savaş Yorgunluğu -6", "Mutluluk +5", "DP -18"],
+        "outcomes": {
+          "warWearinessDelta": -6,
+          "happinessDelta": 5,
+          "dpDelta": -18
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_ve_day_berlin",
+    "title": "Berlin Muharebesi ve Avrupa Zafer Günü (VE Day)",
+    "subtitle": "Tarihsel Kapanış · Mayıs 1945",
+    "historicalDateLabel": "8 Mayıs 1945",
+    "description": "Avrupa kıtasında altı yıldır süren yıkıcı savaşın ardından başkent düşerken kıta çapında barış ve yeniden inşa dönemi başlıyor.",
+    "triggerDay": 2069,
+    "expiryDay": 2140,
+    "uiCategory": "politics",
+    "importance": "important",
+    "targetCountryIds": ["UK", "USA", "RUS", "FRA", "POL", "TUR"],
+    "aiChoiceId": "europe_reconstruction_charter",
+    "defaultChoiceId": "europe_reconstruction_charter",
+    "choices": [
+      {
+        "id": "europe_reconstruction_charter",
+        "label": "Avrupa İmar ve Barış Dönemini Başlat",
+        "summary": "Halk yorgunluğu hızla düşer, istikrar ve ekonomik toparlanma başlar.",
+        "effectsLabel": ["Savaş Yorgunluğu -18", "İstikrar +10", "Mutluluk +12", "Hazine +12.000"],
+        "outcomes": {
+          "warWearinessDelta": -18,
+          "stabilityDelta": 10,
+          "happinessDelta": 12,
+          "moneyDelta": 12000
+        }
+      }
+    ]
+  },
+  {
+    "id": "hist_ww2_potsdam_end_pacific",
+    "title": "Potsdam Konferansı ve Küresel Savaşın Sona Ermesi",
+    "subtitle": "Tarihsel Kapanış · Temmuz–Eylül 1945",
+    "historicalDateLabel": "17 Temmuz / 2 Eylül 1945",
+    "description": "Potsdam’da toplanan müttefik güçler savaş sonrası sınırları ve Pasifik harekâtının kapanış şartlarını kesinleştiriyor.",
+    "triggerDay": 2146,
+    "expiryDay": 2250,
+    "uiCategory": "diplomacy",
+    "importance": "important",
+    "targetCountryIds": ["UK", "USA", "RUS", "JPN", "CHN"],
+    "aiChoiceId": "postwar_order_transition",
+    "defaultChoiceId": "postwar_order_transition",
+    "choices": [
+      {
+        "id": "postwar_order_transition",
+        "label": "Yeni Küresel Barış ve Diplomasi Düzenine Geç",
+        "summary": "Savaş sonrası diplomatik ve ekonomik istikrar pekiştirilir.",
+        "effectsLabel": ["DP +22", "Savaş Yorgunluğu -15", "Enflasyon -%2.0"],
+        "outcomes": {
+          "dpDelta": 22,
+          "warWearinessDelta": -15,
+          "inflationDelta": -2.0
+        }
+      }
+    ]
+  }
+]

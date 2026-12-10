@@ -1,0 +1,49 @@
+{
+  "combat": {
+    "qualityPowerFloor": 0.38,
+    "experienceMaxBonus": 0.45,
+    "moraleBaseFloor": 0.55,
+    "moraleScale": 0.45,
+    "supplyBaseFloor": 0.42,
+    "supplyScale": 0.58,
+    "readinessFloor": 0.45,
+    "readinessScale": 0.55,
+    "techBonusAmplifier": 1.35,
+    "armorOpenTerrainMult": 1.38,
+    "armorBadTerrainMult": 0.72,
+    "armorVsLowAtThreshold": 0.12,
+    "armorVsLowAtBonusMax": 0.48,
+    "armorVsAtPenaltySlope": 0.9,
+    "armorVsAtPenaltyFloor": 0.58,
+    "combinedArmsMaxBonus": 0.28,
+    "combinedArmsThreshold": 0.08,
+    "airGroundPowerScale": 0.044,
+    "airFighterPowerScale": 0.006,
+    "airSuperiorityMaxBonus": 0.65,
+    "airDenialSlope": 0.0011,
+    "airDenialMax": 0.45,
+    "airInferiorityGroundPenaltyMax": 0.22,
+    "fortBonusPerLevel": 0.17,
+    "fortArtillerySuppressionSlope": 1.65,
+    "fortArmorBreakthroughSuppression": 0.35,
+    "fortMinSuppressionFactor": 0.32,
+    "entrenchmentPerPoint": 0.009,
+    "entrenchmentMaxBonus": 0.36,
+    "lanchesterExponent": 0.32,
+    "progressStepBase": 4.4,
+    "progressStepMax": 9.0,
+    "casualtyBaseRate": 0.055
+  },
+  "mobilization": {
+    "defaultDailyRate": 0.14,
+    "minReadiness": 20,
+    "maxReadiness": 100
+  },
+  "powerScore": {
+    "armyPowerDivisor": 18,
+    "airPowerWeight": 2.2,
+    "navyPowerWeight": 0.45,
+    "industryWeight": 6.5,
+    "techWeight": 9.0
+  }
+}
